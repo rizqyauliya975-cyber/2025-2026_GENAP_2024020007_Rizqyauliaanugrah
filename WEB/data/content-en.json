@@ -1,0 +1,751 @@
+{
+  "brand": {
+    "name": "Universitas Handayani Makassar"
+  },
+  "header": {
+    "title": "UNIVERSITAS HANDAYANI",
+    "subtitle": "MAKASSAR"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "departments": "Study Programs",
+    "news": "News & Events",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "admission_btn": "Admission (PMB)"
+  },
+  "stats": [
+    {
+      "number": "10+",
+      "label": "Leading Study Programs"
+    },
+    {
+      "number": "2000+",
+      "label": "Successful Alumni"
+    },
+    {
+      "number": "Very Good",
+      "label": "Institutional Accreditation"
+    },
+    {
+      "number": "2",
+      "label": "Faculties (FIK & FHiS)"
+    }
+  ],
+  "home": {
+    "hero": {
+      "0": {
+        "title": "Shaping Global-Ready Future Leaders",
+        "subtitle": "Join Universitas Handayani Makassar (UHM) in creating technological innovations and digital entrepreneurship excellence with real-world impact.",
+        "cta_text": "Apply Now"
+      },
+      "1": {
+        "title": "Modern Facilities & World-Class Research Ecosystem",
+        "subtitle": "Support your academic journey with high-tech laboratories, integrated digital library, and modern collaborative spaces.",
+        "cta_text": "Explore Programs"
+      },
+      "slides": [
+        {
+          "title": "Universitas Handayani Makassar (UHM)",
+          "subtitle": "The Most Digital & Entrepreneurial University in Eastern Indonesia. Pioneer of IT, computing, and digital business higher education in Makassar.",
+          "cta": "Apply Now",
+          "link": "pendaftaranpmb.html"
+        },
+        {
+          "title": "Computer Science & Law Faculty",
+          "subtitle": "Preparing globally competitive graduates with industry-driven curricula, Artificial Intelligence (AI), cyber law, and entrepreneurship.",
+          "cta": "Explore Programs",
+          "link": "programstudi.html"
+        }
+      ]
+    },
+    "stats": {
+      "prodi_label": "Leading Study Programs",
+      "mhs_label": "Active Students",
+      "akred_val": "Very Good (Baik Sekali)",
+      "akred_label": "BAN-PT Institutional Accreditation"
+    },
+    "about_summary": {
+      "subtitle": "Since 1996",
+      "title": "Welcome to Universitas Handayani Makassar",
+      "desc": "Universitas Handayani Makassar (UHM) is a private information technology-based university in Makassar combining excellence in information technology, legal innovation, and entrepreneurship. The campus focuses on producing professional graduates with a technopreneurial spirit.",
+      "feat1_title": "IT & Technopreneurship",
+      "feat1_desc": "Center of excellence for digital innovation & tech entrepreneurship.",
+      "feat2_title": "Cyber Law & Business",
+      "feat2_desc": "Integration of digital law, economics, & technology studies.",
+      "cta": "More About Us"
+    },
+    "depts_section": {
+      "title": "Featured Study Programs",
+      "subtitle": "Discover study programs tailored to your passion and future career aspirations.",
+      "view_all": "Explore All Faculties & Programs"
+    },
+    "depts": {
+      "0": {
+        "title": "Informatics Engineering",
+        "faculty": "Faculty of Computer Science",
+        "desc": "Producing computer graduates who master software engineering, computer networks and systems design, computer graphics applications, web design, computer-aided design (CAD), information systems, database systems, multimedia, and programming language capabilities.",
+        "link": "View Details"
+      },
+      "1": {
+        "title": "Law Science",
+        "faculty": "Faculty of Law & Social Sciences",
+        "desc": "Producing professional jurists and high-integrity advocates with mastery in business and cyber law.",
+        "link": "View Details"
+      },
+      "2": {
+        "title": "Digital Business & Entrepreneurship",
+        "faculty": "Faculty of Law & Social Sciences",
+        "desc": "Shaping young entrepreneurs and business professionals mastering e-commerce, digital marketing, and startup incubation.",
+        "link": "View Details"
+      },
+      "3": {
+        "title": "Information Systems",
+        "faculty": "Faculty of Computer Science",
+        "desc": "Strategic bridge between IT and business management to design corporate digital transformation solutions.",
+        "link": "View Details"
+      }
+    },
+    "news_section": {
+      "title": "Latest News",
+      "subtitle": "Stay updated with the latest developments, student achievements, and important campus agendas.",
+      "view_all": "View All News"
+    },
+    "testimonials_section": {
+      "title": "What They Say About Handayani",
+      "subtitle": "Hear inspiring experiences from our alumni and active students.",
+      "items": {
+        "0": {
+          "quote": "\"Studying at Universitas Handayani Makassar gave me a strong IT and entrepreneurial foundation. The curriculum is relevant to the digital industry, and the lecturers always guided our innovation projects to success in the workforce.\"",
+          "name": "Andi Pratama, S.Kom.",
+          "role": "Informatics Alumni — Senior Software Engineer at TechAsia"
+        },
+        "1": {
+          "quote": "\"The leadership ecosystem and alumni network at Handayani Makassar are vast. The legal and digital business knowledge I gained during college became the main foundation in pursuing my executive career.\"",
+          "name": "Siti Rahma, S.H.",
+          "role": "Law Alumni — Legal & Compliance Manager"
+        },
+        "2": {
+          "quote": "\"Modern computer lab facilities and intensive hands-on practice make UHM graduates highly prepared for digital era challenges. I am proud to be an alumnus of this campus.\"",
+          "name": "Budi Santoso, S.Kom.",
+          "role": "Information Systems Alumni — Edutech Startup Founder"
+        }
+      }
+    },
+    "welcome": {
+      "title": "Welcome to Universitas Handayani Makassar",
+      "subtitle": "The Leading Digital & Entrepreneurial Campus in Eastern Indonesia",
+      "text": "Universitas Handayani Makassar (UHM), formerly known as STMIK Handayani, is dedicated to producing exceptional human resources who master information technology, computational systems, digital law, and possess high entrepreneurial spirit.",
+      "rector_name": "Prof. Dr. Muhammad Yaumi, M.Hum., M.A.",
+      "rector_title": "Rector of Universitas Handayani Makassar"
+    },
+    "featured_depts_title": "Featured Study Programs",
+    "featured_depts_subtitle": "Study program choices tailored to the needs of the future digital industry.",
+    "latest_news_title": "Latest News & Events",
+    "latest_news_subtitle": "Follow research developments, student achievements, and official agendas at Universitas Handayani Makassar.",
+    "testimonials_title": "What They Say About UHM",
+    "testimonials_subtitle": "Valuable experiences from active students and successful alumni of Universitas Handayani Makassar."
+  },
+  "about": {
+    "rector": {
+      "title": "Rector's Greeting",
+      "name": "Prof. Dr. Muhammad Yaumi, M.Hum., M.A.",
+      "role": "Rector of Universitas Handayani Makassar",
+      "message": "<p>Welcome to the official portal of Universitas Handayani Makassar (UHM). We are deeply proud to be home to thousands of the nation's best youth ready to shape the future. Amid rapid global technological changes and digital transformation, UHM continuously adapts by delivering a dynamic, collaborative, and digital entrepreneurship-oriented curriculum.</p><p>We invite you to explore our vibrant academic programs, facilities, and campus life. Together with Universitas Handayani Makassar, let us realize our aspirations and positively contribute to the advancement of society in Eastern Indonesia and the world.</p>"
+    },
+    "visimisi": {
+      "title": "Vision, Mission & Goals",
+      "visi_title": "Institutional Vision",
+      "visi_text": "\"To become an excellent, innovative world-class research university grounded in humanitarian values by 2035.\"",
+      "misi_title": "Institutional Mission",
+      "misi_list": [
+        "To organize world-class academic and vocational higher education relevant to digital transformation needs.",
+        "To conduct innovative research in computer science, cyber law, and entrepreneurship with real societal impact.",
+        "To implement community service based on information technology applications and creative economy empowerment.",
+        "To build global strategic partnerships with industry, business, government, and leading universities."
+      ]
+    },
+    "header": {
+      "title": "About Universitas Handayani Makassar",
+      "subtitle": "Get to know the history, vision, mission, and leadership of Eastern Indonesia's proud higher education institution."
+    },
+    "history": {
+      "title": "Our Journey & Transformation",
+      "subtitle": "From a pioneer college of informatics to becoming a premier digital university.",
+      "timeline": [
+        {
+          "year": "1996",
+          "title": "Establishment of STMIK Handayani",
+          "desc": "Founded in 1996 as a pioneer in higher education for computer science and informatics management in South Sulawesi."
+        },
+        {
+          "year": "2005",
+          "title": "Independent Campus Expansion",
+          "desc": "Expansion of the independent campus building on Jl. Adhyaksa Baru Makassar along with enhanced networking and computer lab facilities."
+        },
+        {
+          "year": "2015",
+          "title": "Master's Program (S2) in Computer Systems",
+          "desc": "Opened the graduate Master's program in Computer Systems, becoming one of the main reference points for postgraduate IT studies in Eastern Indonesia."
+        },
+        {
+          "year": "2022 - Present",
+          "title": "Transformation to Universitas Handayani Makassar",
+          "desc": "Officially transformed into Universitas Handayani Makassar (UHM) under the Handayani Education Foundation, adding the Faculty of Law and Social Sciences (FHSS)."
+        }
+      ]
+    },
+    "vision_mission": {
+      "title": "Institutional Vision & Mission",
+      "vision": "To become an excellent university in information technology, computing, and digital business with an entrepreneurial spirit and global competitiveness by 2030.",
+      "mission": [
+        "To provide high-quality higher education relevant to digital technology advancements and future industry needs.",
+        "To conduct innovative research in computer science, cyber law, and digital entrepreneurship beneficial to society.",
+        "To perform community service based on the application of information technology and creative economy empowerment.",
+        "To build strategic partnerships with industries, government, and universities both domestically and internationally."
+      ]
+    },
+    "leadership": {
+      "title": "Leadership of Universitas Handayani Makassar",
+      "subtitle": "Dedication and leadership driving UHM toward global excellence standards.",
+      "list": [
+        {
+          "name": "Prof. Dr. Muhammad Yaumi, M.Hum., M.A.",
+          "role": "Rector of Universitas Handayani Makassar",
+          "image": "images/profyaumi.png"
+        },
+        {
+          "name": "Seni Asria, S.T., M.Kom.",
+          "role": "Vice Rector I for Academic & HR Affairs",
+          "image": ""
+        },
+        {
+          "name": "Dr. Imran Taufik, S.T., M.Si.",
+          "role": "Vice Rector II for Finance & Infrastructure Affairs",
+          "image": ""
+        },
+        {
+          "name": "Dr. Ir. Mirfan, S.Kom., M.T., M.Kom., IPM., ASEAN., Eng.",
+          "role": "Vice Rector III for Student Affairs & Cooperation",
+          "image": "images/pakmirfan.png"
+        },
+        {
+          "name": "Dr. Ir. Respaty Namruddin, S.Kom., M.T.",
+          "role": "Dean of Computer Science Faculty (FIKOM)",
+          "image": "images/pakrespaty.png"
+        },
+        {
+          "name": "Dr. Herman, S.H., M.H.",
+          "role": "Dean of Law & Social Sciences Faculty (FHIS)",
+          "image": ""
+        }
+      ]
+    }
+  },
+  "departments": {
+    "header": {
+      "title": "Faculties & Study Programs",
+      "subtitle": "Discover the right study program to shape your future in technology, law, and digital business."
+    },
+    "filters": {
+      "all": "All",
+      "fik": "Faculty of Computer Science",
+      "fhss": "Faculty of Law & Social Sciences",
+      "all_levels": "All Degrees",
+      "level_s2": "Master's (S2)",
+      "level_s1": "Bachelor's (S1)",
+      "level_d3": "Diploma (D3)",
+      "postgrad": "Postgraduate (S2)"
+    },
+    "list": [
+      {
+        "id": "s2-sk",
+        "code": "56101",
+        "name": "Master of Computer Systems",
+        "faculty": "Faculty of Computer Science",
+        "category": "postgrad",
+        "level": "Master's (S2)",
+        "accreditation": "Excellent",
+        "desc": "A premier postgraduate program focusing on advanced computing architecture, Internet of Things (IoT), artificial intelligence, and cyber security.",
+        "modal_desc": "A premier postgraduate program focusing on advanced computing architecture, Internet of Things (IoT), artificial intelligence, and cyber security.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Advanced Computing Architecture & Artificial Intelligence Systems.</li><li>Internet of Things (IoT), Embedded Systems & Advanced Cyber Security.</li></ul><strong style=\"color: var(--primary-navy);\">The Master of Computer Systems Study Program opens 2 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening & Executive Class</strong> (Friday and Saturday) 17:00 to 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Advanced Computer Architecture",
+          "AI & Machine Learning Systems",
+          "Cyber Security & Digital Forensics",
+          "IoT & Embedded Systems"
+        ],
+        "careers": [
+          "IT Director / CIO",
+          "Chief Information Security Officer (CISO)",
+          "AI Systems Architect",
+          "IT Lecturer / Researcher"
+        ]
+      },
+      {
+        "id": "d3-ka",
+        "code": "55401",
+        "name": "Computerized Accounting",
+        "faculty": "Faculty of Computer Science",
+        "category": "fik",
+        "level": "Diploma (D3)",
+        "accreditation": "Excellent",
+        "desc": "A vocational D3 program focusing on the application of information technology in accounting systems, digital tax computation, financial database management, and modern ERP software operation.",
+        "modal_desc": "A vocational D3 program focusing on the application of information technology in accounting systems, digital tax computation, financial database management, and modern ERP software operation.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Accounting Information Systems & Digital Taxation Applications.</li><li>Financial Database Management & ERP Software Implementation.</li></ul><strong style=\"color: var(--primary-navy);\">The Computerized Accounting Study Program opens 2 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Digital Accounting Applications & Taxation Practice",
+          "Financial Database Systems & Advanced Spreadsheets",
+          "ERP Software Implementation (Enterprise Resource Planning)",
+          "Web Programming & Accounting Information Systems"
+        ],
+        "careers": [
+          "Junior Accounting Software Specialist",
+          "Digital Accounting & Taxation Staff",
+          "Financial Database Administrator",
+          "Junior ERP Implementer & Consultant"
+        ]
+      },
+      {
+        "id": "s1-ti",
+        "code": "55201",
+        "name": "Informatics Engineering",
+        "faculty": "Faculty of Computer Science",
+        "category": "fik",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Excellent",
+        "desc": "Producing computer graduates who master software engineering, computer networks and systems design, computer graphics applications, web design, computer-aided design (CAD), information systems, database systems, multimedia, and programming language capabilities.",
+        "modal_desc": "Producing computer graduates who master software engineering, computer networks and systems design, computer graphics applications, web design, computer-aided design (CAD), information systems, database systems, multimedia, and programming language capabilities.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Multimedia, Design, Animation, and Games.</li><li>Web Design, Website Systems, Database, and Networks.</li><li>Software Engineering, Computer Programming, and Database Systems.</li></ul><strong style=\"color: var(--primary-navy);\">The Informatics Engineering Study Program opens 3 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li><li><strong>Executive Class</strong> (Saturday and Sunday) 08:00 to 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Software Engineering",
+          "Data Structures & Algorithms",
+          "Cloud Computing & DevOps",
+          "Mobile & Web App Development"
+        ],
+        "careers": [
+          "Software Engineer",
+          "Fullstack Developer",
+          "Cloud Solutions Architect",
+          "Tech Entrepreneur"
+        ]
+      },
+      {
+        "id": "s1-si",
+        "code": "57201",
+        "name": "Information Systems",
+        "faculty": "Faculty of Computer Science",
+        "category": "fik",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Excellent",
+        "desc": "A strategic bridge between information technology and business management, producing systems analysts capable of designing corporate digital transformation solutions.",
+        "modal_desc": "A strategic bridge between information technology and business management, producing systems analysts capable of designing corporate digital transformation solutions.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>System Analysis & Design, Business Intelligence & Big Data Analytics.</li><li>Enterprise Resource Planning (ERP), E-Business & IT Strategic Management.</li></ul><strong style=\"color: var(--primary-navy);\">The Information Systems Study Program opens 3 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li><li><strong>Executive Class</strong> (Saturday and Sunday) 08:00 to 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "System Analysis & Design",
+          "Database Management",
+          "Enterprise Resource Planning (ERP)",
+          "Business Intelligence & Data Analytics"
+        ],
+        "careers": [
+          "System Analyst",
+          "IT Project Manager",
+          "Data Analyst / BI Specialist",
+          "IT Consultant"
+        ]
+      },
+      {
+        "id": "s1-sk",
+        "code": "56201",
+        "name": "Computer Systems",
+        "faculty": "Faculty of Computer Science",
+        "category": "fik",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Excellent",
+        "desc": "Producing Computer Graduates who master Hardware Engineering, Computer Network Installation, computer design and assembly, Robotics, Microcontrollers, PLC, Troubleshooting as well as mastering application programming and programming language capabilities for hardware processing.",
+        "modal_desc": "Producing Computer Graduates who master Hardware Engineering, Computer Network Installation, computer design and assembly, Robotics, Microcontrollers, PLC, Troubleshooting as well as mastering application programming and programming language capabilities for hardware processing.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Computer Networks, Programming, Linux, and Administrator</li><li>Hardware Engineering, Computer Devices, Robotics, and Embedded Systems.</li></ul><strong style=\"color: var(--primary-navy);\">The Computer Systems Study Program opens 2 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Advanced Computer Networks",
+          "Microcontrollers & Robotics",
+          "Operating & Embedded Systems",
+          "Data Communication & Network Security"
+        ],
+        "careers": [
+          "Network Engineer",
+          "IoT Developer",
+          "System Administrator",
+          "Hardware Engineer"
+        ]
+      },
+      {
+        "id": "d3-mi",
+        "code": "57401",
+        "name": "Informatics Management",
+        "faculty": "Faculty of Computer Science",
+        "category": "fik",
+        "level": "Diploma (D3)",
+        "accreditation": "Excellent",
+        "desc": "A work-ready vocational program with practical skills in administrative information systems management, databases, and applied programming.",
+        "modal_desc": "A work-ready vocational program with practical skills in administrative information systems management, databases, and applied programming.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Applied Web Programming, Database & Office Administrative Computerization.</li><li>Graphic Design, Applied Multimedia & Digital Content Management.</li></ul><strong style=\"color: var(--primary-navy);\">The Informatics Management Study Program opens 2 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Practical Web Programming",
+          "Database Administration",
+          "Office & Accounting Computerization",
+          "Graphic Design & Multimedia"
+        ],
+        "careers": [
+          "Junior Programmer",
+          "Database Administrator",
+          "IT Support Specialist",
+          "Web Content Administrator"
+        ]
+      },
+      {
+        "id": "s1-pti",
+        "code": "83207",
+        "name": "Information Technology Education",
+        "faculty": "Faculty of Computer Science",
+        "category": "fik",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Excellent",
+        "desc": "Equipping future educators and professionals with deep competence in digital curriculum design, interactive learning media, and modern educational pedagogy.",
+        "modal_desc": "Equipping future educators and professionals with deep competence in digital curriculum design, interactive learning media, and modern educational pedagogy.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Digital Pedagogy, IT Curriculum Design & Interactive Learning Media Development.</li><li>Modern Educational Technology, E-Learning Systems & Digital School Administration.</li></ul><strong style=\"color: var(--primary-navy);\">The Information Technology Education Study Program opens 2 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Pedagogy & IT Curriculum Design",
+          "Interactive Learning Media Development",
+          "Educational Technology & E-Learning",
+          "Programming & Computer Network Fundamentals"
+        ],
+        "careers": [
+          "IT Teacher / Instructor",
+          "EduTech & E-Learning Developer",
+          "IT Curriculum Specialist",
+          "Educational Technology Consultant"
+        ]
+      },
+      {
+        "id": "s1-hukum",
+        "code": "74201",
+        "name": "Law",
+        "faculty": "Faculty of Law & Social Sciences",
+        "category": "fhss",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Good",
+        "desc": "Producing law graduates with high integrity and special excellence in cyber law, digital business law, and legal advocacy.",
+        "modal_desc": "Producing law graduates with high integrity and special excellence in cyber law, digital business law, and legal advocacy.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Cyber Law & Digital Information, Advanced Criminal & Civil Law.</li><li>Digital Business Law, Advocacy, Intellectual Property & Litigation.</li></ul><strong style=\"color: var(--primary-navy);\">The Law Study Program opens 3 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li><li><strong>Executive Class</strong> (Saturday and Sunday) 08:00 to 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Criminal & Civil Law",
+          "Cyber Law & Digital Information",
+          "Business Law & Intellectual Property",
+          "Moot Court Practice"
+        ],
+        "careers": [
+          "Advocate / Lawyer",
+          "Digital Business Legal Consultant",
+          "Prosecutor / Judge",
+          "Corporate Legal Officer"
+        ]
+      },
+      {
+        "id": "s1-bisnis",
+        "code": "94202",
+        "name": "Digital Business & Entrepreneurship",
+        "faculty": "Faculty of Law & Social Sciences",
+        "category": "fhss",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Good",
+        "desc": "Shaping young entrepreneurs and business professionals who master e-commerce, digital marketing, startup incubation, and business innovation strategies.",
+        "modal_desc": "Shaping young entrepreneurs and business professionals who master e-commerce, digital marketing, startup incubation, and business innovation strategies.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>E-Commerce Strategy, Digital Marketing & Supply Chain Management.</li><li>Startup Incubation, Fintech & Modern Business Model Innovation.</li></ul><strong style=\"color: var(--primary-navy);\">The Digital Business & Entrepreneurship Study Program opens 3 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li><li><strong>Executive Class</strong> (Saturday and Sunday) 08:00 to 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Digital Marketing & Strategy",
+          "E-Commerce & Supply Chain",
+          "Startup Incubation & Venture",
+          "Digital Financial Management / Fintech"
+        ],
+        "careers": [
+          "Startup Founder / Entrepreneur",
+          "Digital Marketing Specialist",
+          "E-Commerce Manager",
+          "Business Development Lead"
+        ]
+      },
+      {
+        "id": "s1-admin",
+        "code": "63203",
+        "name": "Public Administration",
+        "faculty": "Faculty of Law & Social Sciences",
+        "category": "fhss",
+        "level": "Bachelor's (S1)",
+        "accreditation": "Good",
+        "desc": "Focusing on digital public governance (e-Governance), modern public policy, and transparent, accountable public service management.",
+        "modal_desc": "Focusing on digital public governance (e-Governance), modern public policy, and transparent, accountable public service management.<br><br><strong style=\"color: var(--primary-navy);\">Department Concentrations:</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Digital Public Governance (e-Governance), Smart City & Public Service Management.</li><li>Modern Public Policy Formulation, Bureaucracy & Accountable Digital Leadership.</li></ul><strong style=\"color: var(--primary-navy);\">The Public Administration Study Program opens 3 Classes:</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Regular Class</strong> (Monday to Saturday) 08:00 to 17:00 WITA.</li><li><strong>Evening Class</strong> (Monday to Saturday) 17:00 to 22:00 WITA.</li><li><strong>Executive Class</strong> (Saturday and Sunday) 08:00 to 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Public Service Management",
+          "E-Governance & Smart City",
+          "Public Policy Formulation",
+          "Bureaucracy & Digital Leadership"
+        ],
+        "careers": [
+          "Civil Servant (ASN / PNS)",
+          "Public Policy Analyst",
+          "E-Governance Consultant",
+          "Social Researcher / Activist"
+        ]
+      }
+    ]
+  },
+  "news": {
+    "header": {
+      "title": "Campus News & Events",
+      "subtitle": "Latest updates on research achievements, academic activities, and official agendas at Universitas Handayani Makassar."
+    },
+    "categories": {
+      "all": "All",
+      "berita": "News",
+      "agenda": "Agenda"
+    },
+    "articles": [
+      {
+        "id": 1,
+        "title": "Universitas Handayani Makassar Lecturers Contribute to ADPERTISI National Community Service, Advancing Agricultural Digitalization & Village Cooperatives",
+        "date": "Wednesday, 1 July 2026",
+        "category": "akademik",
+        "cat_label": "Academic & Research",
+        "summary": "Three UHM lecturers served as key speakers at the ADPERTISI 2026 National Community Service in Maros Regency, advancing digital transformation in agriculture and rural cooperatives.",
+        "excerpt": "Three UHM lecturers served as key speakers at the ADPERTISI 2026 National Community Service in Maros Regency, advancing digital transformation in agriculture and rural cooperatives.",
+        "image": "images/berita1.png",
+        "content": "Maros – Lecturers from Universitas Handayani Makassar (UHM) once again demonstrated their commitment to implementing the Tri Dharma of Higher Education through active participation in the ADPERTISI 2026 National Community Service (PKM) held in Marannu Village, Maros Regency.\n\nThis collaborative initiative focused on agricultural digitalization and village cooperative strengthening, aiming to accelerate digital transformation while building sustainable local economic resilience.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">UHM Expert Speakers</strong>From Universitas Handayani Makassar, three selected faculty members delivered specialized sessions:\n• <strong style=\"color: var(--primary-navy);\">Najirah Umar, S.Kom., M.T.</strong> — Digital Technology Applications & Information Systems.\n• <strong style=\"color: var(--primary-navy);\">Arnida Idrus, S.E., M.Si.</strong> — Governance Strengthening & Institutional Management.\n• <strong style=\"color: var(--primary-navy);\">Dr. Imran Taufik, S.T., M.T.</strong> — Community Empowerment Strategies in the Digital Transformation Era.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Program Impact & Key Outcomes</strong>Through interactive presentations and direct mentoring, community members gained practical insights into:\n• Farm business management efficiency via digital information tools.\n• Modernization of accounting and operational systems for village cooperatives.\n• Human resource capacity building to thrive in competitive digital economies.\n\nThe active involvement of UHM lecturers in the ADPERTISI National Community Service reaffirms the institution's dedication to supporting technology-driven, innovative, and self-reliant rural development."
+      },
+      {
+        "id": 2,
+        "title": "Expanding Higher Education Access, Universitas Handayani Makassar Launches 2026/2027 Partnership Scholarship Program",
+        "date": "Friday, 26 June 2026",
+        "category": "akademik",
+        "cat_label": "Academic & Research",
+        "summary": "Universitas Handayani Makassar and strategic partners open scholarship pathways offering up to 100% tuition reduction for outstanding students across Eastern Indonesia.",
+        "excerpt": "Universitas Handayani Makassar and strategic partners open scholarship pathways offering up to 100% tuition reduction for outstanding students across Eastern Indonesia.",
+        "image": "images/berita2.png",
+        "content": "Makassar – In an effort to broaden public access to quality higher education, Universitas Handayani Makassar (UHM) together with the Doctor Haji Alifuddin Foundation officially launched the Partnership Scholarship Program for the 2026/2027 Academic Year.\n\nThis program reflects the institution's commitment to inclusive education by providing tuition assistance for prospective students registering through formal partnerships with government agencies, private corporations, schools, Islamic boarding schools, and local communities.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Scholarship Benefits & Exemptions</strong>Accepted students under the partnership track will receive substantial financial relief, including:\n• <strong style=\"color: var(--primary-navy);\">50% Tuition Discount (BPP):</strong> Continuous 50% reduction on operational tuition fees valid across <strong>7 consecutive semesters</strong>.\n• <strong style=\"color: var(--primary-navy);\">Rp 1,000,000 Development Fee Subsidy (SPP):</strong> Direct deduction applied once at the start of the first semester.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Academic & Career Support Ecosystem</strong>In addition to financial assistance, students benefit from UHM's high-standard learning environment:\n• Experienced faculty and professional IT/business practitioners.\n• Adaptive curriculum tailored to current digital industry requirements.\n• Entrepreneurship incubators and intensive mentoring for aspiring <em>technopreneurs</em>.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Information & Registration Contact</strong>Prospective students interested in applying or inquiring about the partnership scholarship track may contact official admissions representatives:\n• <strong style=\"color: var(--primary-blue);\">Representative:</strong> Memi Pratiwi AM, S.E., M.Ak. (<strong>0822-9935-2625</strong>)\n• <strong style=\"color: var(--primary-blue);\">Official Portal:</strong> <a href=\"https://pmb.handayani.ac.id\" target=\"_blank\" style=\"color: var(--primary-blue); font-weight: 600; text-decoration: underline;\">https://pmb.handayani.ac.id</a>"
+      },
+      {
+        "id": 3,
+        "title": "Universitas Handayani Makassar and Mandai Religious Affairs Office Hold Capacity Building on Digital Financial Literacy",
+        "date": "Thursday, 11 June 2026",
+        "category": "akademik",
+        "cat_label": "Academic & Research",
+        "summary": "Cross-sector collaboration between UHM academics and Mandai Religious Affairs Office to deliver digital financial management training for resilient families in Maros Regency.",
+        "excerpt": "Cross-sector collaboration between UHM academics and Mandai Religious Affairs Office to deliver digital financial management training for resilient families in Maros Regency.",
+        "image": "images/berita3.png",
+        "content": "Maros, June 11, 2026 – To strengthen family resilience in navigating digital era challenges, Universitas Handayani Makassar (UHM) collaborated with the Mandai District Religious Affairs Office (KUA) to conduct a Community Service (PKM) workshop titled <strong>“Capacity Building in Financial Literacy and Family Resilience: Fostering Sakinah and Maslahat Families in the Digital 4.0 Era”</strong>.\n\nHeld in Bontoa Sub-district, Maros Regency, the workshop engaged housewives and members of the Nurul Mukminin Islamic Study Group to equip families with smart household financial management skills amidst widespread digital transaction conveniences.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Key Sessions & Expert Speakers</strong>During this intensive workshop, two senior UHM academics presented essential modules on modern family dynamics:\n• <strong style=\"color: var(--primary-navy);\">Prof. Dr. H. Mashur Razak, S.E., M.M. (Director of UHM Postgraduate):</strong> Emphasized the vital importance of family financial literacy and inclusion, household budgeting, controlling consumer behavior, and building secure long-term financial plans protected against cyber fraud.\n• <strong style=\"color: var(--primary-navy);\">Herlinah, S.Kom., M.Si. (UHM Faculty Member):</strong> Explored strategies for family resilience in the digital 4.0 era, including open communication patterns, emotional support, and mitigating negative impacts of social media and excessive <em>e-commerce</em> habits.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Cross-Sector Synergy Message</strong>Head of Mandai KUA, Muh. Tang, stated that strong families are the foundation of prosperous societies. This collaboration between higher education and religious institutions serves as a concrete step toward building resilient, economically stable families prepared for <em>Society 5.0</em>."
+      },
+      {
+        "id": 4,
+        "title": "Perkuat Sinergi Akademik dan Inovasi, Universitas Handayani Makassar Tandatangani MoU Bersama Institut Teknologi dan Bisnis Kalla",
+        "date": "Tuesday, 26 May 2026",
+        "category": "berita",
+        "cat_label": "News",
+        "summary": "Universitas Handayani Makassar (UHM) expands its strategic partnerships by signing a Memorandum of Understanding (MoU) with Kalla Institute of Technology and Business (ITB Kalla).",
+        "excerpt": "Universitas Handayani Makassar (UHM) expands its strategic partnerships by signing a Memorandum of Understanding (MoU) with Kalla Institute of Technology and Business (ITB Kalla).",
+        "image": "images/berita4.png",
+        "content": "Makassar, May 26, 2026 – Universitas Handayani Makassar (UHM) expanded its strategic partnership network by signing a Memorandum of Understanding (MoU) with Kalla Institute of Technology and Business (ITB Kalla) on Monday, May 25, 2026.\n\nThis official agreement serves as a foundation for both leading institutions to accelerate educational quality, collaborative research, and community service initiatives relevant to modern digital transformation challenges.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Scope of Strategic Collaboration</strong>Through this comprehensive MoU, UHM and ITB Kalla commit to building synergy across several key areas:\n• <strong style=\"color: var(--primary-navy);\">Research & Innovation Collaboration:</strong> Joint faculty research execution and technology development addressing industrial needs.\n• <strong style=\"color: var(--primary-navy);\">Human Resource Development:</strong> Academic competence enhancement and systematic knowledge sharing among lecturers.\n• <strong style=\"color: var(--primary-navy);\">Tri Dharma Implementation:</strong> Execution of community service programs delivering direct benefits to public welfare.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Shared Commitment</strong>Leaders from both institutions highlighted that institutional synergy is essential to cultivating an adaptive, innovative, and globally competitive academic ecosystem. The ceremony concluded with souvenir exchanges and a joint photo session."
+      },
+      {
+        "id": 5,
+        "title": "Guna Perluas Jejaring Internasional, Universitas Handayani Makassar Jalin Kerja Sama dengan Atdikbud KBRI Timor Leste",
+        "date": "Friday, 22 May 2026",
+        "category": "berita",
+        "cat_label": "News",
+        "summary": "Universitas Handayani Makassar (UHM) signed a Memorandum of Understanding with the Education and Culture Attache of the Indonesian Embassy in Timor-Leste on Friday, May 22, 2026 to expand international networks.",
+        "excerpt": "Universitas Handayani Makassar (UHM) signed a Memorandum of Understanding with the Education and Culture Attache of the Indonesian Embassy in Timor-Leste on Friday, May 22, 2026 to expand international networks.",
+        "image": "images/berita5.png",
+        "content": "Makassar, May 22, 2026 – Universitas Handayani Makassar (UHM) reaffirmed its commitment to international academic excellence through the signing of a Memorandum of Understanding with the Education and Culture Attache (Atdikbud) of the Indonesian Embassy (KBRI) in Timor-Leste on Friday, May 22, 2026.\n\nThe bilateral meeting held at UHM Main Campus was attended by Rector of Universitas Handayani Makassar, <strong>Prof. Dr. Muhammad Yaumi, M.Hum., M.A.</strong>, alongside official representative from Atdikbud KBRI Timor-Leste, <strong>Prof. Dr. Teofilo Caldas, M.Si.</strong>\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Core Areas of International Collaboration</strong>This cross-border partnership focuses on advancing the Tri Dharma of Higher Education through:\n• <strong style=\"color: var(--primary-navy);\">Academic Exchanges:</strong> Opportunities for student and faculty exchange programs to build global exposure.\n• <strong style=\"color: var(--primary-navy);\">Cross-Border Research:</strong> Joint scientific investigations and international publications with higher education partners in Timor-Leste.\n• <strong style=\"color: var(--primary-navy);\">Capacity Building:</strong> Mutual utilization of resources and expertise to strengthen institutional governance.\n\nThis MoU marks a milestone in UHM's regional engagement in Southeast Asia, paving the way for graduates to excel on the global stage."
+      },
+      {
+        "id": 6,
+        "title": "Resmi Dikukuhkan, Pengurus IKA Pascasarjana Universitas Handayani Makassar Periode 2026 Siap Bersinergi",
+        "date": "Friday, 22 May 2026",
+        "category": "berita",
+        "cat_label": "News",
+        "summary": "The Postgraduate Alumni Association (IKA) Board of Universitas Handayani Makassar (UHM) for the 2026 period, chaired by Dr. Eng. Ir. Abdul Jalil, S.Kom., M.Kom., was officially inaugurated on Friday, May 22, 2026.",
+        "excerpt": "The Postgraduate Alumni Association (IKA) Board of Universitas Handayani Makassar (UHM) for the 2026 period, chaired by Dr. Eng. Ir. Abdul Jalil, S.Kom., M.Kom., was officially inaugurated on Friday, May 22, 2026.",
+        "image": "images/berita6.png",
+        "content": "Makassar, May 22, 2026 – Universitas Handayani Makassar (UHM) officially inaugurated the new board of the Postgraduate Alumni Association (IKA) for the 2026 period during a hybrid ceremony held on Friday, May 22, 2026.\n\nBased on the official decree handed over during the ceremony, <strong>Dr. Eng. Ir. Abdul Jalil, S.Kom., M.Kom.</strong> was officially inaugurated as Chairman of the UHM Postgraduate Alumni Association for the 2026 period.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Attended by Top University Leadership</strong>The inauguration procession was proudly witnessed by UHM executive leadership:\n• <strong style=\"color: var(--primary-navy);\">Prof. Dr. Muhammad Yaumi, M.Hum., M.A.</strong> — Rector of Universitas Handayani Makassar.\n• <strong style=\"color: var(--primary-navy);\">Prof. Dr. Mashur Razak, S.E., M.M.</strong> — Director of UHM Postgraduate.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Strategic Role of Postgraduate Alumni</strong>In their remarks, both the Rector and Postgraduate Director highlighted the vital role of alumni in bridging the campus with industry and society:\n• Acting as catalysts for strategic partnerships with external organizations.\n• Providing constructive insights for adaptive curriculum modernization.\n• Creating a powerful professional networking platform for all UHM master's degree graduates."
+      },
+      {
+        "id": 7,
+        "title": "Tingkatkan Mutu Pelayanan, Universitas Handayani Makassar Gelar Sertijab Kepala BAAK",
+        "date": "Friday, 22 May 2026",
+        "category": "berita",
+        "cat_label": "News",
+        "summary": "Universitas Handayani Makassar (UHM) held the Handover Ceremony (Sertijab) for the Head of the Academic and Student Affairs Administration Bureau (BAAK) on Friday, May 22, 2026 to enhance administrative service quality.",
+        "excerpt": "Universitas Handayani Makassar (UHM) held the Handover Ceremony (Sertijab) for the Head of the Academic and Student Affairs Administration Bureau (BAAK) on Friday, May 22, 2026 to enhance administrative service quality.",
+        "image": "images/berita7.png",
+        "content": "Makassar, May 22, 2026 – To accelerate digital service integration and administrative excellence, Universitas Handayani Makassar (UHM) held a solemn Handover Ceremony (Sertijab) for the Head of the Academic and Student Affairs Administration Bureau (BAAK).\n\nAttended by university executives, deans, and structural staff, the procession marked the transfer of leadership responsibility for academic administration from outgoing to incoming leadership to establish superior governance.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Leadership Appreciation & Strategic Focus</strong>University management expressed heartfelt appreciation for the outgoing Head of BAAK's dedication in establishing accountable administrative systems. For the incoming official, executive leadership outlined three strategic priorities:\n• <strong style=\"color: var(--primary-navy);\">Digital Acceleration:</strong> Strengthening fast, accurate, and student-friendly integrated academic service portals.\n• <strong style=\"color: var(--primary-navy);\">Service Excellence Culture:</strong> Cultivating responsive and solution-oriented administrative services across all units.\n• <strong style=\"color: var(--primary-navy);\">Cross-Unit Synergy:</strong> Deepening coordination between BAAK, faculties, and study programs to streamline student academic journeys.\n\nThe ceremony concluded with the formal signing of handover documentation, congratulations, and commemorative photographs."
+      },
+      {
+        "id": 8,
+        "title": "Realize a Bright Future, Universitas Handayani Makassar Opens 2026 KIP Kuliah Scholarship Registration",
+        "date": "Tuesday, 5 May 2026",
+        "category": "berita",
+        "cat_label": "News",
+        "summary": "Universitas Handayani Makassar (UHM) officially opens New Student Admission (PMB) registration through the KIP Kuliah scholarship track for the 2026 academic year.",
+        "excerpt": "Universitas Handayani Makassar (UHM) officially opens New Student Admission (PMB) registration through the KIP Kuliah scholarship track for the 2026 academic year.",
+        "image": "images/berita8.png",
+        "content": "Makassar, May 5, 2026 – Universitas Handayani Makassar (UHM) officially opens registration for New Student Admissions (PMB) through the KIP Kuliah pathway for the 2026 academic year. This program reflects the institution's commitment to providing broad access to higher education for high school graduates with academic potential who require financial support.\n\nThrough this pathway, accepted students will receive full scholarship benefits, including:\n• <strong style=\"color: var(--primary-navy);\">Free Tuition:</strong> Full exemption from tuition fees from Semester I through Semester VIII.\n• <strong style=\"color: var(--primary-navy);\">Living Allowance:</strong> Monthly living cost assistance of <strong>Rp 1,100,000 per month</strong>.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Registration Requirements</strong>Based on official regulations, prospective applicants must meet the following criteria:\n• Graduates of SMA/SMK/Equivalent in <strong>2024, 2025, or 2026</strong>.\n• Maximum age limit for applicants is <strong>21 years old</strong>.\n• Possessing a <strong>KIP / KKS / PKH / SKTM</strong> card (at least one).\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Required Documents to Upload (2 copies each)</strong>Prospective students are expected to prepare the following supporting documents:\n• Photocopy of ID Card (KTP) and Family Card (KK).\n• Photocopy of latest Diploma or Certificate of Graduation (SKL).\n• Recent color photograph (red background, neat attire) sizes 2x3 and 3x4.\n• Photocopy of KIP/KKS/PKH or SKTM card.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Registration Procedure</strong>The registration process is conducted online through two main stages:\n• <strong style=\"color: var(--primary-blue);\">KIP Account Creation:</strong> Register and create an account through the official government portal at <a href=\"https://kip-kuliah.kemdiktisaintek.go.id/siswa/pendaftaran/baru\" target=\"_blank\" style=\"color: var(--primary-blue); font-weight: 600; text-decoration: underline;\">https://kip-kuliah.kemdiktisaintek.go.id/siswa/pendaftaran/baru</a>.\n• <strong style=\"color: var(--primary-blue);\">UHM Admission Form:</strong> Complete the internal admission registration form of Universitas Handayani Makassar via the link <a href=\"https://bit.ly/KIP_UHM2026\" target=\"_blank\" style=\"color: var(--primary-blue); font-weight: 600; text-decoration: underline;\">https://bit.ly/KIP_UHM2026</a>.\n\nTogether with Universitas Handayani Makassar, let us build a brighter and more competitive future in the digital era. We invite the nation's best sons and daughters to register immediately for the 2026 KIP Kuliah track and become pioneers of future technology."
+      },
+      {
+        "id": 9,
+        "title": "Universitas Handayani Makassar Lecturers Receive Satyalancana Karya Satya Award from LLDIKTI Region IX",
+        "date": "Saturday, 2 May 2026",
+        "category": "prestasi",
+        "cat_label": "Achievement",
+        "summary": "Three lecturers of Universitas Handayani Makassar (UHM) receive the Satyalancana Karya Satya award from higher education region IX authority as recognition of their dedication and service in higher education.",
+        "excerpt": "Three lecturers of Universitas Handayani Makassar (UHM) receive the Satyalancana Karya Satya award from higher education region IX authority as recognition of their dedication and service in higher education.",
+        "image": "images/berita9.png",
+        "content": "Makassar, May 2, 2026 — Universitas Handayani Makassar (UHM) once again records an outstanding achievement through its lecturers who received the Satyalancana Karya Satya award from the Higher Education Service Agency (LLDIKTI) Region IX as recognition for their dedication and service in higher education.\n\nThis prestigious award was officially conferred to three UHM lecturers who have demonstrated loyalty, integrity, and high commitment in carrying out their duties as educators:\n• <strong style=\"color: var(--primary-navy);\">Dr. Nasrullah, M.Si.</strong>\n• <strong style=\"color: var(--primary-navy);\">Dra. Najirah Umar, S.Kom., M.T.</strong>\n• <strong style=\"color: var(--primary-navy);\">Dr. Abd. Latief Arda, S.Kom., M.T.</strong>\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">About Satyalancana Karya Satya</strong>Satyalancana Karya Satya is an honor awarded by the government of the Republic of Indonesia to civil servants who have demonstrated loyalty, capability, honesty, and discipline in their service over a specific period without flaw.\n\nThis achievement reflects the commitment of Universitas Handayani Makassar to enhancing human resource quality, particularly faculty members, as the main pillar in creating superior and nationally as well as internationally competitive graduates.\n\nFurthermore, this award is expected to motivate the entire UHM academic community to continuously improve performance, professionalism, and tangible contributions in educational development, research, and community service.\n\nUniversitas Handayani Makassar reaffirms its commitment to continuously supporting the professional and career development of its lecturers as part of its efforts to realize quality and sustainable higher education in Indonesia."
+      },
+      {
+        "id": 10,
+        "title": "UHM Student Executive Board Successfully Hosts 'Handayani IT Expo & Digital Career Fair 2026'",
+        "date": "Friday, 20 February 2026",
+        "category": "agenda",
+        "cat_label": "Agenda & Event",
+        "summary": "An exhibition showcasing dozens of student tech innovations alongside a digital job fair attended by over 1,500 visitors from schools and universities.",
+        "excerpt": "An exhibition showcasing dozens of student tech innovations alongside a digital job fair attended by over 1,500 visitors from schools and universities.",
+        "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&auto=format&fit=crop&q=80",
+        "content": "The Student Executive Board (BEM) of Universitas Handayani Makassar collaborated with IT Student Clubs to organize the 'Handayani IT Expo & Digital Career Fair 2026' over three consecutive days.\n\nThe event exhibited various student-created technology products including educational games, e-governance applications, smart robotics, and local e-commerce platforms. The event also offered direct hiring opportunities from dozens of UHM partner companies."
+      },
+      {
+        "id": 11,
+        "title": "UHM Information Systems Faculty Wins National Research Grant for Regional Healthcare Big Data",
+        "date": "Tuesday, 3 February 2026",
+        "category": "akademik",
+        "cat_label": "Academic & Research",
+        "summary": "A UHM research team secured national competitive funding to design a Big Data architecture mapping primary healthcare distribution across South Sulawesi.",
+        "excerpt": "A UHM research team secured national competitive funding to design a Big Data architecture mapping primary healthcare distribution across South Sulawesi.",
+        "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&auto=format&fit=crop&q=80",
+        "content": "A prestigious research milestone was achieved once again by educators from Universitas Handayani Makassar. A faculty research team from the S1 Information Systems program won the National Competitive Research Grant awarded by the Ministry of Higher Education, Science, and Technology.\n\nThe research focuses on leveraging Big Data analytics and Artificial Intelligence to assist regional governments in strategic decision-making regarding medical staff allocation and healthcare facility distribution."
+      },
+      {
+        "id": 12,
+        "title": "Free AWS & Google Cloud Computing Certification Training for Active UHM Students",
+        "date": "Monday, 19 January 2026",
+        "category": "agenda",
+        "cat_label": "Agenda & Event",
+        "summary": "Equipping active students with global industry certifications in Cloud Architecture to prepare them for competitive digital technology careers.",
+        "excerpt": "Equipping active students with global industry certifications in Cloud Architecture to prepare them for competitive digital technology careers.",
+        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80",
+        "content": "As a leading IT higher education institution, Universitas Handayani Makassar launched an intensive, globally certified Cloud Computing training program open free of charge to all active 5th and 7th-semester students.\n\nThe program is a direct collaboration between UHM, AWS Academy, and Google Cloud Education, instructed by officially certified cloud architects."
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "title": "Coming Soon / Akan Datang",
+        "date": "TBD",
+        "date_day": "-",
+        "date_month": "-",
+        "location": "Universitas Handayani Makassar",
+        "time": "-",
+        "desc": "Detail agenda dan kegiatan kampus akan segera diperbarui. Nantikan informasi selanjutnya dari Universitas Handayani Makassar."
+      }
+    ]
+  },
+  "gallery": {
+    "header": {
+      "title": "UHM Campus Gallery",
+      "subtitle": "Documentation of modern facilities, comfortable academic environments, and inspiring activities at Universitas Handayani Makassar."
+    },
+    "items": [
+      {
+        "title": "UHM Main Campus Building Jl. Adhyaksa Baru Makassar",
+        "category": "Facilities",
+        "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Computing Lab & iMac Center FIK Handayani",
+        "category": "Facilities",
+        "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Moot Court Activities of Law Faculty FHSS",
+        "category": "Academic",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Graduation Ceremony & Dies Natalis Universitas Handayani Makassar",
+        "category": "Events",
+        "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Robotics & IoT Team of FIK UHM Students",
+        "category": "Achievement",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Group Discussion Atmosphere at UHM Student Lounge",
+        "category": "Facilities",
+        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&auto=format&fit=crop&q=80"
+      }
+    ]
+  },
+  "contact": {
+    "header": {
+      "title": "Contact Universitas Handayani Makassar",
+      "subtitle": "We are ready to answer your questions regarding study programs, new student admission, and partnership opportunities."
+    },
+    "info": {
+      "address_title": "Main Campus Address",
+      "address_val": "Jl. Adhyaksa Baru No. 1, Kel. Panakkukang, Kec. Panakukang, Kota Makassar, Sulawesi Selatan 90231",
+      "phone_title": "Phone & WhatsApp PMB",
+      "phone_val": "+62 411 454555 | +62 811 444 888",
+      "email_title": "Official Email",
+      "email_val": "info@handayani.ac.id | pmb@handayani.ac.id",
+      "hours_title": "Operational Service Hours",
+      "hours_val": "Monday - Saturday: 08:00 - 16:00 WITA"
+    },
+    "form": {
+      "title": "Send Us a Message",
+      "subtitle": "Please fill out the form below. Our information service team will respond to your message promptly.",
+      "name_label": "Full Name *",
+      "email_label": "Email Address *",
+      "phone_label": "WhatsApp / Phone Number *",
+      "subject_label": "Message Subject *",
+      "message_label": "Message Content *",
+      "submit_btn": "Send Message Now",
+      "success_msg": "Your message has been successfully sent to the Universitas Handayani Makassar team! We will contact you within 24 working hours.",
+      "error_msg": "Please check your form entries again. Make sure all fields marked with * are filled out correctly."
+    }
+  },
+  "admission": {
+    "header": {
+      "title": "UHM New Student Admission (PMB)",
+      "subtitle": "Online New Student Admission System of Universitas Handayani Makassar Academic Year 2026/2027. Realize your future dreams with us."
+    },
+    "steps_title": "PMB Registration Flow & Steps",
+    "req_general": "General Requirements for S1 & D3",
+    "req_docs": "Required Documents to Prepare",
+    "wizard": {
+      "title": "UHM Online Registration Form (PMB)",
+      "subtitle": "Complete each stage of the form carefully and accurately.",
+      "step1_label": "Personal Data",
+      "step2_label": "Program & Education",
+      "step3_label": "Upload Docs",
+      "step4_label": "Confirmation"
+    },
+    "tuition": {
+      "title": "UHM Tuition Fee Details & UKT"
+    },
+    "scholarship": {
+      "title": "UHM Featured Scholarship Programs"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions (FAQ)"
+    }
+  },
+  "footer": {
+    "desc": "Universitas Handayani Makassar (UHM) — The Most Digital & Entrepreneurial University in Eastern Indonesia. Pioneer of IT and digital business higher education in Makassar.",
+    "links_title": "Quick Links",
+    "hours_title": "Service Hours",
+    "contact_title": "Campus Contact",
+    "copyright": "© 2026 Universitas Handayani Makassar. All Rights Reserved.",
+    "dev_note": "Managed by A. Nabil Naufall Rizky"
+  }
+}

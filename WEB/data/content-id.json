@@ -1,0 +1,686 @@
+{
+  "brand": {
+    "name": "Universitas Handayani Makassar"
+  },
+  "header": {
+    "title": "UNIVERSITAS HANDAYANI",
+    "subtitle": "MAKASSAR"
+  },
+  "nav": {
+    "home": "Beranda",
+    "about": "Tentang Kami",
+    "departments": "Program Studi",
+    "news": "Berita & Agenda",
+    "gallery": "Galeri",
+    "contact": "Kontak",
+    "admission_btn": "Pendaftaran PMB"
+  },
+  "stats": [
+    {
+      "number": "10+",
+      "label": "Program Studi Unggulan"
+    },
+    {
+      "number": "2000+",
+      "label": "Alumni Sukses"
+    },
+    {
+      "number": "Baik Sekali",
+      "label": "Akreditasi Institusi BAN - PT"
+    },
+    {
+      "number": "2",
+      "label": "Fakultas Unggulan (FIK & FHIS)"
+    }
+  ],
+  "home": {
+    "stats": {
+      "prodi_label": "Program Studi Unggulan",
+      "mhs_label": "Mahasiswa Aktif",
+      "akred_val": "Baik Sekali",
+      "akred_label": "Akreditasi Institusi BAN-PT"
+    },
+    "about_summary": {
+      "subtitle": "Sejak 1996",
+      "title": "Selamat Datang di Universitas Handayani Makassar",
+      "desc": "Universitas Handayani Makassar (UHM) adalah perguruan tinggi swasta berbasis teknologi informasi di Makassar yang memadukan keunggulan teknologi informasi, inovasi hukum, dan kewirausahaan. Kampus ini berfokus mencetak lulusan profesional yang berjiwa pengusaha teknologi (technopreneur).",
+      "cta": "Selengkapnya Tentang Kami"
+    },
+    "depts_section": {
+      "title": "Program Studi Unggulan",
+      "subtitle": "Temukan program studi yang sesuai dengan passion dan aspirasi karir masa depan anda.",
+      "view_all": "Jelajahi Semua Fakultas & Prodi"
+    },
+    "depts": {
+      "0": {
+        "title": "Teknik Informatika",
+        "faculty": "Fakultas Ilmu Komputer",
+        "desc": "Menghasilkan sarjana komputer yang menguasai rekayasa perangkat lunak (Software), Jaringan Komputer dan perancangan sistem, aplikasi komputer grafik, desain web, komputer aided design, Sistem informasi, database sistem, Multimedia dan kemampuan bahasa pemrograman.",
+        "link": "Lihat Detail"
+      },
+      "1": {
+        "title": "Hukum",
+        "faculty": "Fakultas Hukum & Ilmu Sosial",
+        "desc": "Mencetak yuris profesional dan advokat berintegritas tinggi dengan penguasaan hukum bisnis dan siber.",
+        "link": "Lihat Detail"
+      },
+      "2": {
+        "title": "Kewirausahaan",
+        "faculty": "Fakultas Hukum & Ilmu Sosial",
+        "desc": "Membentuk entrepreneur muda dan profesional bisnis yang menguasai e-commerce, digital marketing, dan inkubasi startup.",
+        "link": "Lihat Detail"
+      },
+      "3": {
+        "title": "Sistem Informasi",
+        "faculty": "Fakultas Ilmu Komputer",
+        "desc": "Jembatan strategis antara teknologi informasi dan manajemen bisnis untuk merancang solusi transformasi digital perusahaan.",
+        "link": "Lihat Detail"
+      }
+    },
+    "news_section": {
+      "title": "Berita Terbaru",
+      "subtitle": "Ikuti perkembangan terkini di lingkungan kampus.",
+      "view_all": "Lihat Semua Berita"
+    },
+    "welcome": {
+      "title": "Selamat Datang di Universitas Handayani Makassar",
+      "subtitle": "Kampus Digital & Kewirausahaan Terdepan di Indonesia Timur",
+      "text": "Universitas Handayani Makassar (UHM) yang sebelumnya dikenal sebagai STMIK Handayani, terus berkomitmen mencetak sumber daya manusia unggul yang menguasai teknologi informasi, sistem komputasi, hukum digital, serta berjiwa kewirausahaan tinggi.",
+      "rector_name": "Prof. Dr. Muhammad Yaumi, M.Hum., M.A.",
+      "rector_title": "Rektor Universitas Handayani Makassar"
+    },
+    "featured_depts_title": "Program Studi Unggulan",
+    "featured_depts_subtitle": "Pilihan program studi yang disesuaikan dengan kebutuhan industri digital masa depan.",
+    "latest_news_title": "Berita & Agenda Terkini",
+    "latest_news_subtitle": "Ikuti perkembangan riset, prestasi mahasiswa, dan agenda kegiatan di Universitas Handayani Makassar."
+  },
+  "about": {
+    "rector": {
+      "title": "Sambutan Rektor",
+      "name": "Prof. Dr. Muhammad Yaumi, M.Hum., M.A.",
+      "role": "Rektor Universitas Handayani Makassar",
+      "message": "<p>Selamat datang di portal resmi Universitas Handayani Makassar (UHM). Kami sangat bangga dapat menjadi rumah bagi ribuan pemuda-pemudi terbaik bangsa yang siap mengukir masa depan. Di tengah pesatnya perubahan teknologi global dan transformasi digital, UHM terus beradaptasi dengan menghadirkan kurikulum yang dinamis, kolaboratif, dan berorientasi pada kewirausahaan digital.</p><p>Kami mengundang Anda untuk menjelajahi berbagai program akademik, fasilitas, dan kehidupan kampus kami yang vibrant. Bersama Universitas Handayani Makassar, mari kita wujudkan cita-cita dan berkontribusi positif bagi kemajuan masyarakat Indonesia Timur dan dunia.</p>"
+    },
+    "visimisi": {
+      "title": "Visi, Misi & Tujuan",
+      "visi_title": "Visi Institusi",
+      "visi_text": "\"Menjadi universitas riset kelas dunia yang unggul, inovatif, dan berlandaskan nilai-nilai luhur kemanusiaan pada tahun 2035.\"",
+      "misi_title": "Misi Institusi",
+      "misi_list": [
+        "Menyelenggarakan pendidikan tinggi akademik dan vokasi berstandar internasional yang relevan dengan kebutuhan transformasi digital.",
+        "Mengembangkan riset inovatif di bidang ilmu komputer, hukum siber, dan kewirausahaan yang berdampak nyata pada masyarakat.",
+        "Melaksanakan pengabdian kepada masyarakat berbasis penerapan teknologi informasi dan pemberdayaan ekonomi kreatif.",
+        "Membangun kemitraan strategis global dengan industri, dunia usaha, pemerintah, dan perguruan tinggi terkemuka."
+      ]
+    },
+    "header": {
+      "title": "Tentang Universitas Handayani Makassar",
+      "subtitle": "Mengenal lebih dekat sejarah, visi, misi, dan pimpinan institusi pendidikan tinggi kebanggaan Indonesia Timur."
+    },
+    "history": {
+      "title": "Jejak Langkah & Transformasi",
+      "subtitle": "Dari pelopor sekolah tinggi informatika hingga menjadi universitas digital terdepan.",
+      "timeline": [
+        {
+          "year": "1996",
+          "title": "Berdirinya STMIK Handayani",
+          "desc": "Didirikan pada tahun 1996 sebagai pelopor pendidikan tinggi ilmu komputer dan manajemen informatika di Provinsi Sulawesi Selatan."
+        },
+        {
+          "year": "2005",
+          "title": "Pengembangan Kampus Mandiri",
+          "desc": "Perluasan gedung kampus mandiri di Jl. Adhyaksa Baru Makassar serta peningkatan fasilitas laboratorium komputer jaringan."
+        },
+        {
+          "year": "2015",
+          "title": "Pembukaan Magister (S2) Sistem Komputer",
+          "desc": "Membuka program pascasarjana S2 Sistem Komputer yang menjadi salah satu rujukan utama studi lanjut IT di Indonesia Timur."
+        },
+        {
+          "year": "2022 - Sekarang",
+          "title": "Transformasi Menjadi Universitas Handayani Makassar",
+          "desc": "Resmi bertransformasi menjadi Universitas Handayani Makassar (UHM) di bawah Yayasan Pendidikan Handayani dengan penambahan Fakultas Hukum dan Ilmu Sosial (FHSS)."
+        }
+      ]
+    },
+    "vision_mission": {
+      "title": "Visi & Misi Institusi",
+      "vision": "Menjadi universitas unggul di bidang teknologi informasi, komputasi, dan bisnis digital yang berjiwa kewirausahaan serta berdaya saing global pada tahun 2030.",
+      "mission": [
+        "Menyelenggarakan pendidikan tinggi yang bermutu dan relevan dengan perkembangan teknologi digital serta kebutuhan industri masa depan.",
+        "Mengembangkan penelitian inovatif di bidang ilmu komputer, hukum siber, dan kewirausahaan digital yang bermanfaat bagi masyarakat.",
+        "Melaksanakan pengabdian kepada masyarakat berbasis penerapan teknologi informasi dan pemberdayaan ekonomi kreatif.",
+        "Membangun kerjasama strategis dengan industri, pemerintah, dan perguruan tinggi dalam maupun luar negeri."
+      ]
+    },
+    "leadership": {
+      "title": "Pimpinan Universitas Handayani Makassar",
+      "subtitle": "Dedikasi dan kepemimpinan untuk membawa UHM menuju standar keunggulan global.",
+      "list": [
+        {
+          "name": "Prof. Dr. Muhammad Yaumi, M.Hum., M.A.",
+          "role": "Rektor Universitas Handayani Makassar",
+          "image": "images/profyaumi.png"
+        },
+        {
+          "name": "Seni Asria, S.T., M.Kom.",
+          "role": "WR. I Bidang Akademik & SDM",
+          "image": ""
+        },
+        {
+          "name": "Dr. Imran Taufik, S.T., M.Si.",
+          "role": "WR. II Bidang Keuangan & Sapras",
+          "image": ""
+        },
+        {
+          "name": "Dr. Ir. Mirfan, S.Kom., M.T., M.Kom., IPM., ASEAN., Eng.",
+          "role": "WR. III Bidang Kemahasiswaan & Kerjasama",
+          "image": "images/pakmirfan.png"
+        },
+        {
+          "name": "Dr. Ir. Respaty Namruddin, S.Kom., M.T.",
+          "role": "Dekan Fakultas Ilmu Komputer (FIKOM)",
+          "image": "images/pakrespaty.png"
+        },
+        {
+          "name": "Dr. Herman, S.H., M.H.",
+          "role": "Dekan Fakultas Hukum dan Ilmu Sosial (FHIS)",
+          "image": ""
+        }
+      ]
+    }
+  },
+  "departments": {
+    "header": {
+      "title": "Fakultas & Program Studi",
+      "subtitle": "Temukan program studi yang tepat untuk merancang masa depan Anda di dunia teknologi, hukum, dan bisnis digital."
+    },
+    "filters": {
+      "all": "Semua",
+      "fik": "Fakultas Ilmu Komputer",
+      "fhss": "Fakultas Hukum & Ilmu Sosial",
+      "all_levels": "Semua Jenjang",
+      "level_s2": "Magister (S2)",
+      "level_s1": "Sarjana (S1)",
+      "level_d3": "Diploma (D3)",
+      "postgrad": "Pascasarjana (S2)"
+    },
+    "list": [
+      {
+        "id": "s2-sk",
+        "code": "56101",
+        "name": "Sistem Komputer",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "postgrad",
+        "level": "Magister (S2)",
+        "accreditation": "Baik Sekali",
+        "desc": "Program pascasarjana unggulan yang berfokus pada arsitektur komputasi lanjut, Internet of Things (IoT), kecerdasan buatan, dan keamanan siber.",
+        "modal_desc": "Program pascasarjana unggulan yang berfokus pada arsitektur komputasi lanjut, Internet of Things (IoT), kecerdasan buatan, dan keamanan siber.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Arsitektur Komputasi Lanjut & Artificial Intelligence Systems.</li><li>Internet of Things (IoT), Embedded Systems & Keamanan Siber Lanjut.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Magister Sistem Komputer membuka 2 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam & Executive</strong> (Jumat dan Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Advanced Computer Architecture",
+          "AI & Machine Learning Systems",
+          "Cyber Security & Digital Forensics",
+          "IoT & Embedded Systems"
+        ],
+        "careers": [
+          "IT Director / CIO",
+          "Chief Information Security Officer (CISO)",
+          "AI Systems Architect",
+          "Dosen / Peneliti IT"
+        ]
+      },
+      {
+        "id": "d3-ka",
+        "code": "55401",
+        "name": "Komputerisasi Akuntansi",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "fik",
+        "level": "Diploma (D3)",
+        "accreditation": "Baik Sekali",
+        "desc": "Program vokasi D3 yang berfokus pada penerapan teknologi informasi dalam sistem akuntansi perpajakan, pengelolaan database keuangan, perancangan aplikasi akuntansi, serta pengoperasian perangkat lunak ERP modern.",
+        "modal_desc": "Program vokasi D3 yang berfokus pada penerapan teknologi informasi dalam sistem akuntansi perpajakan, pengelolaan database keuangan, perancangan aplikasi akuntansi, serta pengoperasian perangkat lunak ERP modern.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Sistem Informasi Akuntansi & Aplikasi Perpajakan Digital.</li><li>Pengelolaan Basis Data Keuangan & Implementasi Software ERP.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Komputerisasi Akuntansi membuka 2 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Praktik Aplikasi Akuntansi & Perpajakan Digital",
+          "Sistem Basis Data Keuangan & Spreadsheet Lanjut",
+          "Implementasi Software ERP (Enterprise Resource Planning)",
+          "Pemrograman Web & Sistem Informasi Akuntansi"
+        ],
+        "careers": [
+          "Junior Accounting Software Specialist",
+          "Staf Akuntansi Digital & Perpajakan",
+          "Administrator Basis Data Keuangan",
+          "Implementor & Konsultan ERP Junior"
+        ]
+      },
+      {
+        "id": "s1-ti",
+        "code": "55201",
+        "name": "Teknik Informatika",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "fik",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik Sekali",
+        "desc": "Menghasilkan sarjana komputer yang menguasai rekayasa perangkat lunak (Software), Jaringan Komputer dan perancangan sistem, aplikasi komputer grafik, desain web, komputer aided design, Sistem informasi, database sistem, Multimedia dan kemampuan bahasa pemrograman.",
+        "modal_desc": "Menghasilkan sarjana komputer yang menguasai rekayasa perangkat lunak (Software), Jaringan Komputer dan perancangan sistem, aplikasi komputer grafik, desain web, komputer aided design, Sistem informasi, database sistem, Multimedia dan kemampuan bahasa pemrograman.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Multimedia, Design, Animasi dan Game.</li><li>Web Desain, Website System, Database dan jaringan.</li><li>Rekayasa Perangkat Lunak, Pemrograman Komputer dan Database System.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Teknik Informatika membuka 3 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li><li><strong>Kelas Executive</strong> (Sabtu dan Minggu) Pukul 08:00 sampai pukul 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Rekayasa Perangkat Lunak",
+          "Struktur Data & Algoritma",
+          "Cloud Computing & DevOps",
+          "Mobile & Web App Development"
+        ],
+        "careers": [
+          "Software Engineer",
+          "Fullstack Developer",
+          "Cloud Solutions Architect",
+          "Tech Entrepreneur"
+        ]
+      },
+      {
+        "id": "s1-si",
+        "code": "57201",
+        "name": "Sistem Informasi",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "fik",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik Sekali",
+        "desc": "Jembatan strategis antara teknologi informasi dan manajemen bisnis, menghasilkan analis sistem yang mampu merancang solusi transformasi digital perusahaan.",
+        "modal_desc": "Jembatan strategis antara teknologi informasi dan manajemen bisnis, menghasilkan analis sistem yang mampu merancang solusi transformasi digital perusahaan.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Analisis & Perancangan Sistem, Business Intelligence & Big Data Analytics.</li><li>Enterprise Resource Planning (ERP), E-Business & Manajemen Strategis IT.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Sistem Informasi membuka 3 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li><li><strong>Kelas Executive</strong> (Sabtu dan Minggu) Pukul 08:00 sampai pukul 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Analisis & Perancangan Sistem",
+          "Manajemen Basis Data",
+          "Enterprise Resource Planning (ERP)",
+          "Business Intelligence & Data Analytics"
+        ],
+        "careers": [
+          "System Analyst",
+          "IT Project Manager",
+          "Data Analyst / BI Specialist",
+          "IT Consultant"
+        ]
+      },
+      {
+        "id": "s1-sk",
+        "code": "56201",
+        "name": "Sistem Komputer",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "fik",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik Sekali",
+        "desc": "Menghasilkan Sarjana Komputer yang menguasai Rekayasa Perangkat Keras (Hardware), Instalasi Jaringan Komputer, perancangan dan perakitan komputer, Robotika, Mikrokontroler, PLC, Troubleshooting serta menguasai pemrograman aplikasi dan kemampuan bahasa pemrograman untuk pengolahan perangkat keras.",
+        "modal_desc": "Menghasilkan Sarjana Komputer yang menguasai Rekayasa Perangkat Keras (Hardware), Instalasi Jaringan Komputer, perancangan dan perakitan komputer, Robotika, Mikrokontroler, PLC, Troubleshooting serta menguasai pemrograman aplikasi dan kemampuan bahasa pemrograman untuk pengolahan perangkat keras.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Jaringan Komputer, Pemrograman, Linux dan Administrator</li><li>Rekayasa Hardware, Perangkat Komputer, Robotika dan Embedded System.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Sistem Komputer membuka 2 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Jaringan Komputer & Lanjut",
+          "Mikrokontroler & Robotika",
+          "Sistem Operasi & Embedded",
+          "Komunikasi Data & Keamanan Jaringan"
+        ],
+        "careers": [
+          "Network Engineer",
+          "IoT Developer",
+          "System Administrator",
+          "Hardware Engineer"
+        ]
+      },
+      {
+        "id": "d3-mi",
+        "code": "57401",
+        "name": "Manajemen Informatika",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "fik",
+        "level": "Diploma (D3)",
+        "accreditation": "Baik Sekali",
+        "desc": "Program vokasi yang siap kerja dengan keterampilan praktis dalam pengelolaan sistem informasi administrasi, database, dan pemrograman aplikatif.",
+        "modal_desc": "Program vokasi yang siap kerja dengan keterampilan praktis dalam pengelolaan sistem informasi administrasi, database, dan pemrograman aplikatif.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Pemrograman Web Aplikatif, Database & Komputerisasi Administrasi Perkantoran.</li><li>Desain Grafis, Multimedia Aplikatif & Manajemen Konten Digital.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Manajemen Informatika membuka 2 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Pemrograman Web Praktis",
+          "Administrasi Basis Data",
+          "Komputerisasi Perkantoran & Akuntansi",
+          "Desain Grafis & Multimedia"
+        ],
+        "careers": [
+          "Junior Programmer",
+          "Database Administrator",
+          "IT Support Specialist",
+          "Web Content Administrator"
+        ]
+      },
+      {
+        "id": "s1-pti",
+        "code": "83207",
+        "name": "Pendidikan Teknologi Informasi",
+        "faculty": "Fakultas Ilmu Komputer",
+        "category": "fik",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik Sekali",
+        "desc": "Mencetak pendidik dan profesional di bidang teknologi informasi yang kompeten dalam kurikulum digital, media pembelajaran interaktif, serta teknologi pedagogi modern.",
+        "modal_desc": "Mencetak pendidik dan profesional di bidang teknologi informasi yang kompeten dalam kurikulum digital, media pembelajaran interaktif, serta teknologi pedagogi modern.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Pedagogi Digital, Desain Kurikulum IT & Pengembangan Media Pembelajaran Interaktif.</li><li>Teknologi Pendidikan Modern, E-Learning Systems & Administrasi Sekolah Digital.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Pendidikan Teknologi Informasi membuka 2 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li></ul>",
+        "curriculum": [
+          "Pedagogi & Desain Kurikulum IT",
+          "Pengembangan Media Pembelajaran Interaktif",
+          "Teknologi Pendidikan & E-Learning",
+          "Dasar Pemrograman & Jaringan Komputer"
+        ],
+        "careers": [
+          "Guru / Instruktur Teknologi Informasi",
+          "Pengembang EduTech & E-Learning",
+          "Kurikulum IT Specialist",
+          "Konsultan Teknologi Pendidikan"
+        ]
+      },
+      {
+        "id": "s1-hukum",
+        "code": "74201",
+        "name": "Ilmu Hukum",
+        "faculty": "Fakultas Hukum & Ilmu Sosial",
+        "category": "fhss",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik",
+        "desc": "Menghasilkan sarjana hukum yang berintegritas tinggi dengan keunggulan khusus di bidang hukum siber (cyber law), hukum bisnis digital, dan advokasi.",
+        "modal_desc": "Menghasilkan sarjana hukum yang berintegritas tinggi dengan keunggulan khusus di bidang hukum siber (cyber law), hukum bisnis digital, dan advokasi.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Hukum Siber & Informasi Digital (Cyber Law) & Hukum Pidana / Perdata Lanjut.</li><li>Hukum Bisnis Digital, Advokasi, Kekayaan Intelektual & Litigasi.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Ilmu Hukum membuka 3 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li><li><strong>Kelas Executive</strong> (Sabtu dan Minggu) Pukul 08:00 sampai pukul 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Hukum Pidana & Perdata",
+          "Hukum Siber & Informasi Digital (Cyber Law)",
+          "Hukum Bisnis & Kekayaan Intelektual",
+          "Praktik Peradilan Semu (Moot Court)"
+        ],
+        "careers": [
+          "Advokat / Pengacara",
+          "Konsultan Hukum Bisnis Digital",
+          "Jaksa / Hakim",
+          "Legal Officer Perusahaan"
+        ]
+      },
+      {
+        "id": "s1-bisnis",
+        "code": "94202",
+        "name": "Bisnis Digital & Kewirausahaan",
+        "faculty": "Fakultas Hukum & Ilmu Sosial",
+        "category": "fhss",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik",
+        "desc": "Membentuk wirausahawan muda dan profesional bisnis yang menguasai e-commerce, digital marketing, startup incubation, dan strategi inovasi bisnis.",
+        "modal_desc": "Membentuk wirausahawan muda dan profesional bisnis yang menguasai e-commerce, digital marketing, startup incubation, dan strategi inovasi bisnis.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>E-Commerce Strategy, Digital Marketing & Manajemen Supply Chain.</li><li>Startup Incubation, Fintech & Inovasi Model Bisnis Modern.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Bisnis Digital & Kewirausahaan membuka 3 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li><li><strong>Kelas Executive</strong> (Sabtu dan Minggu) Pukul 08:00 sampai pukul 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Digital Marketing & Strategy",
+          "E-Commerce & Supply Chain",
+          "Startup Incubation & Venture",
+          "Manajemen Keuangan Digital / Fintech"
+        ],
+        "careers": [
+          "Startup Founder / Entrepreneur",
+          "Digital Marketing Specialist",
+          "E-Commerce Manager",
+          "Business Development Lead"
+        ]
+      },
+      {
+        "id": "s1-admin",
+        "code": "63203",
+        "name": "Administrasi Publik",
+        "faculty": "Fakultas Hukum & Ilmu Sosial",
+        "category": "fhss",
+        "level": "Sarjana (S1)",
+        "accreditation": "Baik",
+        "desc": "Fokus pada tata kelola pemerintahan digital (e-Governance), kebijakan publik modern, dan manajemen pelayanan publik yang transparan dan akuntabel.",
+        "modal_desc": "Fokus pada tata kelola pemerintahan digital (e-Governance), kebijakan publik modern, dan manajemen pelayanan publik yang transparan dan akuntabel.<br><br><strong style=\"color: var(--primary-navy);\">Konsentrasi Jurusan :</strong><ul style=\"margin: 8px 0 16px 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li>Tata Kelola Pemerintahan Digital (e-Governance), Smart City & Manajemen Pelayanan Publik.</li><li>Formulasi Kebijakan Publik Modern, Birokrasi & Kepemimpinan Digital Akuntabel.</li></ul><strong style=\"color: var(--primary-navy);\">Program Studi Administrasi Publik membuka 3 Kelas yaitu :</strong><ul style=\"margin: 8px 0 0 20px; list-style-type: disc; display: flex; flex-direction: column; gap: 6px;\"><li><strong>Kelas Reguler</strong> (Senin sampai Sabtu) Pukul 08:00 sampai dengan 17:00 WITA.</li><li><strong>Kelas Malam</strong> (Senin sampai Sabtu) Pukul 17:00 sampai dengan 22:00 WITA.</li><li><strong>Kelas Executive</strong> (Sabtu dan Minggu) Pukul 08:00 sampai pukul 20:00 WITA.</li></ul>",
+        "curriculum": [
+          "Manajemen Pelayanan Publik",
+          "E-Governance & Kota Cerdas (Smart City)",
+          "Formulasi Kebijakan Publik",
+          "Birokrasi & Kepemimpinan Digital"
+        ],
+        "careers": [
+          "Aparatur Sipil Negara (ASN / PNS)",
+          "Analis Kebijakan Publik",
+          "Konsultan E-Governance",
+          "Aktivis / Peneliti Sosial"
+        ]
+      }
+    ]
+  },
+  "news": {
+    "header": {
+      "title": "Berita & Agenda UHM",
+      "subtitle": "Informasi terkini seputar pencapaian riset, kegiatan akademik, dan agenda resmi Universitas Handayani Makassar."
+    },
+    "categories": {
+      "all": "Semua",
+      "berita": "Berita",
+      "agenda": "Agenda"
+    },
+    "articles": [
+      {
+        "id": 1,
+        "title": "Dosen Universitas Handayani Makassar Berkontribusi dalam PKM Nasional ADPERTISI, Dorong Digitalisasi Pertanian dan Penguatan Koperasi Desa",
+        "date": "Rabu, 1 Juli 2026",
+        "category": "akademik",
+        "cat_label": "Akademik & Riset",
+        "summary": "Tiga dosen UHM menjadi narasumber dalam Pengabdian kepada Masyarakat (PKM) Nasional ADPERTISI 2026 di Kabupaten Maros, mengangkat transformasi digital pertanian dan koperasi.",
+        "image": "images/berita1.png",
+        "content": "Maros – Dosen Universitas Handayani Makassar (UHM) kembali menunjukkan komitmennya dalam mengimplementasikan Tri Dharma Perguruan Tinggi melalui partisipasi aktif pada Pengabdian kepada Masyarakat (PKM) Nasional ADPERTISI Tahun 2026 yang dilaksanakan di Desa Marannu, Kabupaten Maros.\n\nKegiatan kolaboratif ini mengangkat tema strategis mengenai digitalisasi pertanian dan penguatan koperasi desa, dengan tujuan utama mendorong transformasi digital sektor pertanian sekaligus meningkatkan kapasitas ekonomi lokal masyarakat.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Narasumber Dosen UHM</strong>Dari Universitas Handayani Makassar, tiga dosen terpilih turut berperan sebagai narasumber ahli yang memaparkan strategi adaptasi teknologi:\n• <strong style=\"color: var(--primary-navy);\">Najirah Umar, S.Kom., M.T.</strong> — Pemanfaatan Teknologi Digital & Sistem Informasi.\n• <strong style=\"color: var(--primary-navy);\">Arnida Idrus, S.E., M.Si.</strong> — Penguatan Tata Kelola & Manajemen Kelembagaan.\n• <strong style=\"color: var(--primary-navy);\">Dr. Imran Taufik, S.T., M.T.</strong> — Strategi Pemberdayaan Masyarakat Era Transformasi Digital.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Dampak & Harapan Program</strong>Melalui pemaparan interaktif dan pendampingan langsung, masyarakat desa memperoleh wawasan praktis terkait:\n• Efisiensi pengelolaan usaha tani melalui teknologi informasi.\n• Modernisasi sistem pembukuan dan operasional koperasi desa.\n• Penguatan kompetensi sumber daya manusia untuk bersaing di era digital.\n\nKeterlibatan dosen UHM dalam PKM Nasional ADPERTISI yang melibatkan ratusan akademisi se-Indonesia ini menjadi bukti kontribusi nyata institusi dalam mendukung pembangunan daerah yang inovatif, mandiri, dan berbasis ilmu pengetahuan teknologi."
+      },
+      {
+        "id": 2,
+        "title": "Perluas Akses Pendidikan Tinggi, Universitas Handayani Makassar Luncurkan Program Beasiswa Kerja Sama Tahun Akademik 2026/2027",
+        "date": "Jumat, 26 Juni 2026",
+        "category": "akademik",
+        "cat_label": "Akademik & Riset",
+        "summary": "Universitas Handayani Makassar bersama mitra strategis membuka jalur beasiswa potongan UKT hingga 100% bagi calon mahasiswa berprestasi dan kurang mampu di Indonesia Timur.",
+        "image": "images/berita2.png",
+        "content": "Makassar – Dalam upaya memperluas akses masyarakat terhadap pendidikan tinggi yang berkualitas, Universitas Handayani Makassar (UHM) bersama Yayasan Doktor Haji Alifuddin resmi meluncurkan Program Beasiswa Kerja Sama Tahun Akademik 2026/2027.\n\nProgram ini merupakan bentuk nyata komitmen institusi dalam menghadirkan layanan pendidikan yang inklusif bagi calon mahasiswa yang mendaftar melalui jalur kemitraan dengan instansi pemerintah, perusahaan, sekolah, pesantren, maupun komunitas.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Keunggulan & Fasilitas Beasiswa</strong>Penerima beasiswa pada jalur kerja sama ini akan mendapatkan keringanan biaya pendidikan yang sangat signifikan, antara lain:\n• <strong style=\"color: var(--primary-navy);\">Potongan BPP 50%:</strong> Keringanan Biaya Penyelenggaraan Pendidikan sebesar 50% yang berlaku terus menerus selama <strong>7 semester berturut-turut</strong>.\n• <strong style=\"color: var(--primary-navy);\">Potongan SPP Rp 1.000.000:</strong> Subsidi langsung Sumbangan Pembinaan Pendidikan yang diberikan satu kali pada awal masa perkuliahan.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Ekosistem Akademik & Karier</strong>Selain kemudahan pembiayaan, mahasiswa UHM akan didukung oleh ekosistem pembelajaran berstandar tinggi:\n• Dosen profesional dan berpengalaman di bidang teknologi dan bisnis.\n• Kurikulum adaptif yang selaras dengan kebutuhan industri digital masa kini.\n• Inkubator kewirausahaan serta pendampingan intensif bagi mahasiswa berminat di bidang <em>technopreneurship</em>.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Layanan Informasi & Pendaftaran</strong>Calon mahasiswa yang ingin memperoleh informasi konsultasi pendaftaran beasiswa kerja sama dapat langsung menghubungi narahubung resmi:\n• <strong style=\"color: var(--primary-blue);\">Narahubung:</strong> Memi Pratiwi AM, S.E., M.Ak. (<strong>0822-9935-2625</strong>)\n• <strong style=\"color: var(--primary-blue);\">Portal Resmi:</strong> <a href=\"https://pmb.handayani.ac.id\" target=\"_blank\" style=\"color: var(--primary-blue); font-weight: 600; text-decoration: underline;\">https://pmb.handayani.ac.id</a>"
+      },
+      {
+        "id": 3,
+        "title": "Universitas Handayani Makassar dan KUA Mandai Gelar Capacity Building Literasi Keuangan dan Ketahanan Keluarga di Era Digital 4.0",
+        "date": "Kamis, 11 Juni 2026",
+        "category": "akademik",
+        "cat_label": "Akademik & Riset",
+        "summary": "Kolaborasi lintas sektor antara akademisi UHM dan KUA Mandai dalam memberikan pelatihan pengelolaan keuangan digital bagi keluarga madani di Kabupaten Maros.",
+        "image": "images/berita3.png",
+        "content": "Maros, 11 Juni 2026 – Dalam upaya memperkuat ketahanan keluarga menghadapi tantangan era digital, Universitas Handayani Makassar (UHM) bekerja sama dengan Kantor Urusan Agama (KUA) Kecamatan Mandai menyelenggarakan Pengabdian kepada Masyarakat (PKM) bertajuk <strong>“Capacity Building Literasi Keuangan dan Ketahanan Keluarga: Ikhtiar Mewujudkan Keluarga Sakinah Maslahat di Era Digital 4.0”</strong>.\n\nKegiatan yang berlangsung di Kelurahan Bontoa, Kabupaten Maros ini menyasar para ibu rumah tangga dan anggota Majelis Taklim Nurul Mukminin guna memberikan keterampilan manajemen keuangan rumah tangga yang bijak di era kemudahan transaksi digital.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Materi & Pemateri Ahli</strong>Dalam pelatihan intensif ini, dua akademisi senior UHM memaparkan materi krusial seputar keluarga masa kini:\n• <strong style=\"color: var(--primary-navy);\">Prof. Dr. H. Mashur Razak, S.E., M.M. (Direktur Pascasarjana UHM):</strong> Membahas pentingnya literasi dan inklusi keuangan keluarga, mulai dari penyusunan anggaran rumah tangga, pengendalian perilaku konsumtif, hingga perencanaan keuangan jangka panjang yang aman dari kejahatan siber.\n• <strong style=\"color: var(--primary-navy);\">Herlinah, S.Kom., M.Si. (Dosen UHM):</strong> Mengupas tuntas ketahanan keluarga di era digital 4.0, termasuk strategi menjaga harmonisasi, pola komunikasi asertif, serta mitigasi dampak negatif media sosial dan <em>e-commerce</em> dalam rumah tangga.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Pesan Kunci Kolaborasi</strong>Kepala KUA Mandai, Muh. Tang, menegaskan bahwa keluarga adalah fondasi utama kesejahteraan masyarakat. Kolaborasi lintas sektor antara perguruan tinggi dan Kementerian Agama ini menjadi kontribusi nyata dalam mewujudkan masyarakat madani yang berkarakter, tangguh secara ekonomi, dan siap menyongsong era <em>Society 5.0</em>."
+      },
+      {
+        "id": 4,
+        "title": "Perkuat Sinergi Akademik dan Inovasi, Universitas Handayani Makassar Tandatangani MoU Bersama Institut Teknologi dan Bisnis Kalla",
+        "date": "Selasa, 26 Mei 2026",
+        "category": "berita",
+        "cat_label": "Berita",
+        "summary": "Universitas Handayani Makassar (UHM) kembali memperluas jejaring kemitraan strategis melalui penandatanganan Memorandum of Understanding (MoU) bersama Institut Teknologi dan Bisnis (ITB) Kalla.",
+        "image": "images/berita4.png",
+        "content": "Makassar, 26 Mei 2026 – Universitas Handayani Makassar (UHM) terus memperluas jejaring kemitraan strategisnya melalui penandatanganan Memorandum of Understanding (MoU) bersama Institut Teknologi dan Bisnis (ITB) Kalla pada Senin, 25 Mei 2026.\n\nKesepakatan resmi ini menjadi landasan kolaborasi kedua perguruan tinggi unggulan dalam mempercepat akselerasi kualitas pendidikan, penelitian kolaboratif, serta pengabdian masyarakat yang relevan dengan tantangan transformasi digital masa kini.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Ruang Lingkup Kerja Sama</strong>Melalui MoU strategis ini, UHM dan ITB Kalla sepakat untuk membangun sinergi komprehensif yang mencakup:\n• <strong style=\"color: var(--primary-navy);\">Kolaborasi Riset & Inovasi:</strong> Pelaksanaan penelitian bersama dosen serta pengembangan teknologi berbasis kebutuhan industri.\n• <strong style=\"color: var(--primary-navy);\">Pengembangan Sumber Daya Manusia:</strong> Peningkatan kompetensi tenaga pendidik serta pertukaran pengetahuan (*knowledge sharing*) antar-dosen.\n• <strong style=\"color: var(--primary-navy);\">Implementasi Tri Dharma:</strong> Pelaksanaan program pengabdian kepada masyarakat yang berdampak langsung bagi peningkatan kesejahteraan publik.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Komitmen Bersama</strong>Pimpinan dari kedua institusi menegaskan bahwa sinergi antarlembaga pendidikan tinggi merupakan langkah krusial untuk menciptakan ekosistem akademik yang adaptif, inovatif, dan berdaya saing global. Acara ditutup dengan pertukaran cenderamata dan foto bersama sebagai simbol eratnya hubungan kelembagaan."
+      },
+      {
+        "id": 5,
+        "title": "Guna Perluas Jejaring Internasional, Universitas Handayani Makassar Jalin Kerja Sama dengan Atdikbud KBRI Timor Leste",
+        "date": "Jumat, 22 Mei 2026",
+        "category": "berita",
+        "cat_label": "Berita",
+        "summary": "Universitas Handayani Makassar (UHM) menandatangani Nota Kesepahaman dengan Atase Pendidikan dan Kebudayaan (Atdikbud) KBRI Timor Leste pada Jumat, 22 Mei 2026 guna memperluas jejaring internasional.",
+        "image": "images/berita5.png",
+        "content": "Makassar, 22 Mei 2026 – Universitas Handayani Makassar (UHM) kembali mengambil langkah nyata dalam mewujudkan visinya menuju perguruan tinggi berkelas dunia melalui penandatanganan Nota Kesepahaman dengan Atase Pendidikan dan Kebudayaan (Atdikbud) KBRI Timor Leste pada Jumat, 22 Mei 2026.\n\nPertemuan bilateral yang berlangsung khidmat di kampus utama UHM ini dihadiri langsung oleh Rektor Universitas Handayani Makassar, <strong>Prof. Dr. Muhammad Yaumi, M.Hum., M.A.</strong>, beserta perwakilan delegasi resmi Atdikbud KBRI Timor Leste, <strong>Prof. Dr. Teofilo Caldas, M.Si.</strong>\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Poin Utama Kesepahaman Internasional</strong>Kolaborasi strategis lintas negara ini menitikberatkan pada penguatan Tri Dharma Perguruan Tinggi yang mencakup:\n• <strong style=\"color: var(--primary-navy);\">Pertukaran Akademik:</strong> Peluang pertukaran mahasiswa maupun dosen untuk mendapatkan eksposur dan wawasan internasional.\n• <strong style=\"color: var(--primary-navy);\">Riset Lintas Negara:</strong> Kolaborasi penelitian ilmiah dan publikasi internasional bersama perguruan tinggi mitra di Timor Leste.\n• <strong style=\"color: var(--primary-navy);\">Pengembangan Kapasitas:</strong> Pemanfaatan fasilitas dan keahlian bersama guna mendorong penguatan mutu kelembagaan kedua belah pihak.\n\nPenandatanganan Nota Kesepahaman ini menjadi babak baru bagi UHM dalam memperluas pengaruh akademiknya di Asia Tenggara dan membuka jalan bagi lulusan yang mampu bersaing di kancah global."
+      },
+      {
+        "id": 6,
+        "title": "Resmi Dikukuhkan, Pengurus IKA Pascasarjana Universitas Handayani Makassar Periode 2026 Siap Bersinergi",
+        "date": "Jumat, 22 Mei 2026",
+        "category": "berita",
+        "cat_label": "Berita",
+        "summary": "Pengurus Ikatan Keluarga Alumni (IKA) Pascasarjana Universitas Handayani Makassar (UHM) periode 2026 yang diketuai oleh Dr. Eng. Ir. Abdul Jalil, S.Kom., M.Kom. resmi dikukuhkan pada Jumat, 22 Mei 2026.",
+        "image": "images/berita6.png",
+        "content": "Makassar, 22 Mei 2026 – Universitas Handayani Makassar (UHM) resmi mengukuhkan kepengurusan baru Ikatan Keluarga Alumni (IKA) Pascasarjana masa bakti 2026 melalui agenda “Penyerahan SK & Pengukuhan Pengurus IKA Pascasarjana UHM” yang diselenggarakan secara <em>hybrid</em> pada Jumat, 22 Mei 2026.\n\nBerdasarkan Surat Keputusan resmi yang diserahkan langsung oleh pimpinan universitas, <strong>Dr. Eng. Ir. Abdul Jalil, S.Kom., M.Kom.</strong> resmi diamanahkan dan dikukuhkan sebagai Ketua IKA Pascasarjana Universitas Handayani Makassar Periode 2026.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Dihadiri Pimpinan Tertinggi Kampus</strong>Prosesi pengukuhan ini disaksikan dengan penuh kebanggaan oleh jajaran pimpinan utama kampus:\n• <strong style=\"color: var(--primary-navy);\">Prof. Dr. Muhammad Yaumi, M.Hum., M.A.</strong> selaku Rektor Universitas Handayani Makassar.\n• <strong style=\"color: var(--primary-navy);\">Prof. Dr. Mashur Razak, S.E., M.M.</strong> selaku Direktur Pascasarjana Universitas Handayani Makassar.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Peran Strategis Alumni Pascasarjana</strong>Dalam sambutannya, Rektor UHM dan Direktur Pascasarjana menekankan bahwa IKA Pascasarjana memiliki peran krusial dalam memperkuat sinergi kampus dengan industri dan masyarakat:\n• Menjadi jembatan kolaborasi dan kemitraan strategis dengan berbagai instansi eksternal.\n• Memberikan kontribusi pemikiran konstruktif untuk pembaruan kurikulum yang relevan dengan perkembangan zaman.\n• Menjadi wadah *networking* profesional yang solid dan berdaya saing tinggi bagi seluruh lulusan magister UHM."
+      },
+      {
+        "id": 7,
+        "title": "Tingkatkan Mutu Pelayanan, Universitas Handayani Makassar Gelar Sertijab Kepala BAAK",
+        "date": "Jumat, 22 Mei 2026",
+        "category": "berita",
+        "cat_label": "Berita",
+        "summary": "Universitas Handayani Makassar (UHM) menggelar acara Serah Terima Jabatan (Sertijab) Kepala Biro Administrasi Akademik dan Kemahasiswaan (BAAK) pada Jumat, 22 Mei 2026 guna meningkatkan mutu pelayanan.",
+        "image": "images/berita7.png",
+        "content": "Makassar, 22 Mei 2026 – Dalam rangka akselerasi digitalisasi layanan serta peningkatan mutu administrasi kampus, Universitas Handayani Makassar (UHM) melaksanakan upacara Serah Terima Jabatan (Sertijab) Kepala Biro Administrasi Akademik dan Kemahasiswaan (BAAK) di kampus utama UHM.\n\nProsesi penting yang dihadiri jajaran rektorat, dekanat, dan staf struktural ini menandai beralihnya tanggung jawab kepemimpinan biro pelayanan akademik dari pejabat lama kepada pejabat baru demi menghadirkan tata kelola yang semakin prima.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Apresiasi & Harapan Pimpinan</strong>Pimpinan universitas menyampaikan penghargaan mendalam atas dedikasi luar biasa Kepala BAAK sebelumnya dalam membangun fondasi administrasi yang rapi dan akuntabel. Kepada pejabat baru, rektorat menekankan tiga fokus utama kepemimpinan masa depan:\n• <strong style=\"color: var(--primary-navy);\">Akselerasi Digitalisasi:</strong> Penguatan sistem layanan akademik terintegrasi yang cepat, akurat, dan ramah mahasiswa.\n• <strong style=\"color: var(--primary-navy);\">Peningkatan Mutu Pelayanan (*Service Excellence*):</strong> Menghadirkan budaya pelayanan yang responsif dan solutif bagi seluruh sivitas akademika.\n• <strong style=\"color: var(--primary-navy);\">Sinergi Lintas Unit:</strong> Mempererat koordinasi antara BAAK, fakultas, dan program studi demi kelancaran proses perkuliahan hingga kelulusan.\n\nAcara ditutup secara formal dengan penandatanganan berita acara serah terima jabatan oleh kedua pejabat, dilanjutkan dengan pemberian selamat dan foto bersama."
+      },
+      {
+        "id": 8,
+        "title": "Wujudkan Masa Depan Gemilang, Universitas Handayani Makassar Buka Pendaftaran Jalur KIP Kuliah 2026",
+        "date": "Selasa, 5 Mei 2026",
+        "category": "berita",
+        "cat_label": "Berita",
+        "summary": "Universitas Handayani Makassar (UHM) secara resmi membuka pendaftaran Penerimaan Mahasiswa Baru (PMB) melalui jalur KIP Kuliah untuk tahun akademik 2026.",
+        "image": "images/berita8.png",
+        "content": "Makassar, 5 Mei 2026 – Universitas Handayani Makassar (UHM) secara resmi membuka pendaftaran Penerimaan Mahasiswa Baru (PMB) melalui jalur KIP Kuliah untuk tahun akademik 2026. Program ini merupakan bentuk komitmen institusi dalam memberikan akses pendidikan tinggi yang luas bagi lulusan sekolah menengah yang memiliki potensi akademik namun memerlukan dukungan ekonomi.\n\nMelalui jalur ini, mahasiswa yang dinyatakan lolos akan mendapatkan fasilitas beasiswa penuh, antara lain:\n• <strong style=\"color: var(--primary-navy);\">Kuliah Gratis:</strong> Pembebasan biaya pendidikan mulai dari semester I hingga semester VIII.\n• <strong style=\"color: var(--primary-navy);\">Uang Saku:</strong> Mendapatkan bantuan biaya hidup sebesar <strong>Rp 1.100.000,- per bulan</strong>.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Persyaratan Pendaftaran</strong>Berdasarkan ketentuan resmi, calon pendaftar wajib memenuhi kriteria berikut:\n• Lulusan SMA/SMK/Sederajat pada tahun <strong>2024, 2025, atau 2026</strong>.\n• Batas usia maksimal pendaftar adalah <strong>21 tahun</strong>.\n• Memiliki kartu <strong>KIP / KKS / PKH / SKTM</strong> (salah satunya).\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Dokumen yang Diupload (Masing-masing 2 lembar)</strong>Calon mahasiswa diharapkan menyiapkan dokumen pendukung sebagai berikut:\n• Fotokopi KTP dan Kartu Keluarga (KK).\n• Fotokopi Ijazah terakhir atau Surat Keterangan Lulus (SKL).\n• Pas Foto terbaru (latar merah, pakaian rapi) ukuran 2×3 dan 3×4.\n• Fotokopi kartu KIP/KKS/PKH atau SKTM.\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Tata Cara Pendaftaran</strong>Proses pendaftaran dilakukan secara daring (online) melalui dua tahapan utama:\n• <strong style=\"color: var(--primary-blue);\">Pembuatan Akun KIP:</strong> Silakan membuat akun pendaftaran melalui laman resmi pemerintah di <a href=\"https://kip-kuliah.kemdiktisaintek.go.id/siswa/pendaftaran/baru\" target=\"_blank\" style=\"color: var(--primary-blue); font-weight: 600; text-decoration: underline;\">https://kip-kuliah.kemdiktisaintek.go.id/siswa/pendaftaran/baru</a>.\n• <strong style=\"color: var(--primary-blue);\">Formulir Penerimaan UHM:</strong> Melanjutkan pengisian formulir pendaftaran internal Universitas Handayani Makassar melalui tautan <a href=\"https://bit.ly/KIP_UHM2026\" target=\"_blank\" style=\"color: var(--primary-blue); font-weight: 600; text-decoration: underline;\">https://bit.ly/KIP_UHM2026</a>.\n\nBersama Universitas Handayani Makassar mari mencetak masa depan yang lebih cerah dan kompetitif di era digital. Kami mengundang putra-putri terbaik bangsa untuk segera mendaftarkan diri pada jalur KIP Kuliah 2026 dan menjadi pionir teknologi masa depan."
+      },
+      {
+        "id": 9,
+        "title": "Dosen Universitas Handayani Makassar Raih Satyalancana Karya Satya dari LLDIKTI Wilayah IX",
+        "date": "Sabtu, 2 Mei 2026",
+        "category": "prestasi",
+        "cat_label": "Prestasi",
+        "summary": "Tiga dosen Universitas Handayani Makassar (UHM) menerima penghargaan Satyalancana Karya Satya dari Lembaga Layanan Pendidikan Tinggi (LLDIKTI) Wilayah IX sebagai pengakuan atas dedikasi dan pengabdian di bidang pendidikan tinggi.",
+        "image": "images/berita9.png",
+        "content": "Makassar, 2 Mei 2026 — Universitas Handayani Makassar (UHM) kembali menorehkan prestasi melalui capaian dosennya yang menerima penghargaan Satyalancana Karya Satya dari Lembaga Layanan Pendidikan Tinggi (LLDIKTI) Wilayah IX sebagai bentuk pengakuan atas dedikasi dan pengabdian di bidang pendidikan tinggi.\n\nPenghargaan bergengsi tersebut diberikan secara resmi kepada tiga dosen UHM yang dinilai telah menunjukkan loyalitas, integritas, serta komitmen tinggi dalam menjalankan tugas sebagai tenaga pendidik:\n• <strong style=\"color: var(--primary-navy);\">Dr. Nasrullah, M.Si.</strong>\n• <strong style=\"color: var(--primary-navy);\">Dra. Najirah Umar, S.Kom., M.T.</strong>\n• <strong style=\"color: var(--primary-navy);\">Dr. Abd. Latief Arda, S.Kom., M.T.</strong>\n\n<strong style=\"font-size: 1.15rem; color: var(--primary-navy); display: block; margin-bottom: 8px; border-bottom: 2px solid var(--primary-blue); padding-bottom: 4px; width: fit-content;\">Tentang Satyalancana Karya Satya</strong>Satyalancana Karya Satya merupakan tanda kehormatan yang diberikan oleh pemerintah Republik Indonesia kepada aparatur sipil negara yang telah menunjukkan kesetiaan, kecakapan, kejujuran, serta kedisiplinan dalam pengabdian selama kurun waktu tertentu tanpa cacat.\n\nPencapaian ini menjadi refleksi komitmen Universitas Handayani Makassar dalam mendorong peningkatan kualitas sumber daya manusia, khususnya tenaga pendidik, sebagai pilar utama dalam menciptakan lulusan yang unggul dan berdaya saing di tingkat nasional maupun internasional.\n\nSelain itu, penghargaan ini diharapkan dapat menjadi motivasi bagi seluruh sivitas akademika UHM untuk terus meningkatkan kinerja, profesionalisme, serta kontribusi nyata dalam pengembangan pendidikan, penelitian, dan pengabdian kepada masyarakat luas.\n\nUniversitas Handayani Makassar menegaskan komitmennya untuk terus mendukung pengembangan kompetensi dan karier dosen sebagai bagian dari upaya mewujudkan pendidikan tinggi yang berkualitas dan berkelanjutan di Indonesia."
+      },
+      {
+        "id": 10,
+        "title": "BEM UHM Sukses Gelar 'Handayani IT Expo & Digital Career Fair 2026'",
+        "date": "Jumat, 20 Februari 2026",
+        "category": "agenda",
+        "cat_label": "Agenda & Event",
+        "summary": "Pameran puluhan karya inovasi teknologi mahasiswa sekaligus bursa kerja digital yang dihadiri lebih dari 1.500 pengunjung dari berbagai sekolah dan kampus.",
+        "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=600&auto=format&fit=crop&q=80",
+        "content": "Badan Eksekutif Mahasiswa (BEM) Universitas Handayani Makassar berkolaborasi dengan Unit Kegiatan Mahasiswa (UKM) IT menyelenggarakan 'Handayani IT Expo & Digital Career Fair 2026' selama tiga hari berturut-turut.\n\nAcara ini memamerkan berbagai produk teknologi karya mahasiswa, seperti game edukasi, aplikasi e-governance, robot cerdas, hingga platform e-commerce lokal. Selain pameran, acara ini juga membuka peluang karir langsung dari puluhan perusahaan mitra UHM."
+      },
+      {
+        "id": 11,
+        "title": "Dosen Sistem Informasi UHM Raih Hibah Riset Nasional Pengembangan Big Data Kesehatan Daerah",
+        "date": "Selasa, 3 Februari 2026",
+        "category": "akademik",
+        "cat_label": "Akademik & Riset",
+        "summary": "Tim riset dosen UHM memenangkan pendanaan nasional untuk merancang arsitektur Big Data guna memetakan sebaran layanan kesehatan primer di Sulawesi Selatan.",
+        "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=600&auto=format&fit=crop&q=80",
+        "content": "Prestasi membanggakan di bidang penelitian kembali diraih oleh tenaga pendidik Universitas Handayani Makassar. Tim dosen dari Program Studi S1 Sistem Informasi berhasil memperoleh Hibah Riset Kompetitif Nasional yang diselenggarakan oleh Kementerian Pendidikan Tinggi, Riset, dan Teknologi.\n\nPenelitian ini berfokus pada pemanfaatan analitik Big Data dan kecerdasan buatan untuk membantu pemerintah daerah dalam pengambilan keputusan strategis terkait alokasi tenaga medis dan fasilitas kesehatan."
+      },
+      {
+        "id": 12,
+        "title": "Pelatihan Cloud Computing AWS & Google Cloud Gratis untuk Mahasiswa Aktif UHM",
+        "date": "Senin, 19 Januari 2026",
+        "category": "agenda",
+        "cat_label": "Agenda & Event",
+        "summary": "Membekali mahasiswa dengan sertifikasi internasional di bidang arsitektur komputasi awan (Cloud Architecture) sebagai bekal menghadapi dunia kerja modern.",
+        "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&auto=format&fit=crop&q=80",
+        "content": "Sebagai lembaga pendidikan tinggi IT terdepan, Universitas Handayani Makassar membuka kelas pelatihan intensif Cloud Computing bersertifikasi internasional yang terbuka secara gratis bagi seluruh mahasiswa aktif semester 5 dan 7.\n\nProgram ini merupakan hasil kerjasama langsung antara UHM dengan AWS Academy dan Google Cloud Education, yang dipandu oleh instruktur tersertifikasi resmi."
+      }
+    ],
+    "events": [
+      {
+        "id": 1,
+        "title": "Coming Soon / Akan Datang",
+        "date": "TBD",
+        "date_day": "-",
+        "date_month": "-",
+        "location": "Universitas Handayani Makassar",
+        "time": "-",
+        "desc": "Detail agenda dan kegiatan kampus akan segera diperbarui. Nantikan informasi selanjutnya dari Universitas Handayani Makassar."
+      }
+    ]
+  },
+  "gallery": {
+    "header": {
+      "title": "Galeri UHM",
+      "subtitle": "Dokumentasi fasilitas modern, lingkungan akademis yang nyaman, serta berbagai aktivitas inspiratif di Universitas Handayani Makassar."
+    },
+    "items": [
+      {
+        "title": "Gedung Kampus Utama UHM Jl. Adhyaksa Baru Makassar",
+        "category": "Fasilitas",
+        "image": "https://images.unsplash.com/photo-1562774053-701939374585?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Laboratorium Komputasi & iMac Center FIK Handayani",
+        "category": "Fasilitas",
+        "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Kegiatan Peradilan Semu (Moot Court) Fakultas Hukum FHSS",
+        "category": "Akademik",
+        "image": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Suasana Wisuda & Dies Natalis Universitas Handayani Makassar",
+        "category": "Kegiatan",
+        "image": "https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Tim Robotika & IoT Mahasiswa FIK UHM",
+        "category": "Prestasi",
+        "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop&q=80"
+      },
+      {
+        "title": "Suasana Diskusi & Kerja Kelompok di Student Lounge UHM",
+        "category": "Fasilitas",
+        "image": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&auto=format&fit=crop&q=80"
+      }
+    ]
+  },
+  "contact": {
+    "header": {
+      "title": "Hubungi Universitas Handayani Makassar",
+      "subtitle": "Kami siap menjawab pertanyaan Anda seputar program studi, pendaftaran mahasiswa baru, serta peluang kerjasama."
+    },
+    "info": {
+      "address_title": "Alamat Kampus Utama",
+      "address_val": "Jl. Adhyaksa Baru No. 1, Kel. Panakkukang, Kec. Panakukang, Kota Makassar, Sulawesi Selatan 90231",
+      "phone_title": "Telepon & WhatsApp PMB",
+      "phone_val": "+62 411 454555 | +62 811 444 888",
+      "email_title": "Email Resmi",
+      "email_val": "info@handayani.ac.id | pmb@handayani.ac.id",
+      "hours_title": "Jam Layanan Operasional",
+      "hours_val": "Senin - Sabtu: 08:00 - 16:00 WITA"
+    },
+    "form": {
+      "title": "Kirim Pesan kepada Kami",
+      "subtitle": "Silakan isi formulir di bawah ini. Tim layanan informasi kami akan segera merespons pesan Anda.",
+      "name_label": "Nama Lengkap *",
+      "email_label": "Alamat Email *",
+      "phone_label": "Nomor WhatsApp / HP *",
+      "subject_label": "Subjek Pesan *",
+      "message_label": "Isi Pesan *",
+      "submit_btn": "Kirim Pesan Sekarang",
+      "success_msg": "Pesan Anda berhasil terkirim ke tim Universitas Handayani Makassar! Kami akan segera menghubungi Anda dalam 24 jam kerja.",
+      "error_msg": "Mohon periksa kembali isian formulir Anda. Pastikan semua kolom bertanda * diisi dengan benar."
+    }
+  },
+  "admission": {
+    "header": {
+      "title": "Pendaftaran Mahasiswa Baru (PMB) UHM",
+      "subtitle": "Sistem Penerimaan Mahasiswa Baru Online Universitas Handayani Makassar Tahun Akademik 2026/2027. Wujudkan cita-cita masa depan Anda bersama kami."
+    },
+    "steps_title": "Alur & Tahapan Pendaftaran PMB",
+    "req_general": "Persyaratan Umum Pendaftaran S1 & D3",
+    "req_docs": "Dokumen Berkas yang Harus Disiapkan",
+    "wizard": {
+      "title": "Formulir Pendaftaran Online (PMB) UHM",
+      "subtitle": "Lengkapi setiap tahapan formulir dengan teliti dan benar.",
+      "step1_label": "Data Pribadi",
+      "step2_label": "Prodi & Pendidikan",
+      "step3_label": "Unggah Berkas",
+      "step4_label": "Konfirmasi"
+    },
+    "tuition": {
+      "title": "Rincian Biaya Kuliah & UKT UHM"
+    },
+    "scholarship": {
+      "title": "Program Beasiswa Unggulan UHM"
+    },
+    "faq": {
+      "title": "Pertanyaan Sering Diajukan (FAQ)"
+    }
+  },
+  "footer": {
+    "desc": "Universitas Handayani Makassar (UHM) — The Most Digital & Entrepreneurial University in Eastern Indonesia. Pelopor pendidikan tinggi IT dan bisnis digital di Kota Makassar.",
+    "links_title": "Tautan Cepat",
+    "hours_title": "Jam Layanan",
+    "contact_title": "Kontak Kampus",
+    "copyright": "© 2026 Universitas Handayani Makassar. Hak Cipta Dilindungi Undang-Undang.",
+    "dev_note": "Dikelola oleh A. Nabil Naufall Rizky"
+  }
+}

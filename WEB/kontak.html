@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hubungi Kami</title>
+  <meta name="description"
+    content="Informasi kontak, lokasi kampus Jl. Adhyaksa Baru Makassar, dan formulir pesan Universitas Handayani Makassar.">
+
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Header Placeholder -->
+  <div id="header-placeholder"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Beranda</a>
+          <span>/</span>
+          <span data-i18n="nav.contact">Hubungi Kami</span>
+        </nav>
+        <h1 class="animate-fade-up" data-i18n="contact.header.title">Hubungi Kami</h1>
+        <p class="animate-fade-up delay-100" data-i18n="contact.header.subtitle">Kami siap membantu menjawab segala
+          pertanyaan Anda terkait pendaftaran, layanan akademik, maupun kerja sama kelembagaan.</p>
+      </div>
+    </header>
+
+    <!-- Contact Info Boxes Section -->
+    <section class="section" style="padding-bottom: 20px;">
+      <div class="container">
+        <div class="grid-3" id="contact-info-boxes">
+          <!-- Address Box -->
+          <div class="info-box glass-card reveal-on-scroll">
+            <div class="info-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor"
+                stroke-width="2" fill="none">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg></div>
+            <h3 class="info-title" data-i18n="contact.info.address_title">Alamat Kampus Utama</h3>
+            <p class="info-desc">Jl. Adhyaksa Baru No. 1, Makassar, Sulawesi Selatan.</p>
+          </div>
+
+          <!-- Contact & Email Box -->
+          <div class="info-box glass-card reveal-on-scroll delay-100">
+            <div class="info-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor"
+                stroke-width="2" fill="none">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                </path>
+              </svg></div>
+            <h3 class="info-title" data-i18n="contact.info.phone_title">Kontak & Email</h3>
+            <p class="info-desc">
+              <strong>(0411) 4673395</strong><br>
+              <span>info@handayani.ac.id</span>
+            </p>
+          </div>
+
+          <!-- Hours Box -->
+          <div class="info-box glass-card reveal-on-scroll delay-200">
+            <div class="info-icon"><svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor"
+                stroke-width="2" fill="none">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg></div>
+            <h3 class="info-title" data-i18n="contact.info.hours_title">Jam Operasional Layanan</h3>
+            <p class="info-desc" data-i18n="contact.info.hours_val">Senin - Jumat: 08:00 - 16:00 WITA<br>Sabtu: 08:00 -
+              13:00 WITA (Minggu Libur)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Form & Map Section -->
+    <section class="section" style="padding-top: 20px;">
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- Contact Form -->
+          <div class="form-card glass-card reveal-on-scroll">
+            <h2 class="form-title" data-i18n="contact.form.title">Kirim Pesan kepada Kami</h2>
+            <p class="form-subtitle" data-i18n="contact.form.subtitle">Silakan lengkapi formulir di bawah ini. Tim
+              layanan informasi kami akan membalas pesan Anda dalam waktu maksimal 24 jam kerja.</p>
+
+            <!-- Alert Feedback Box -->
+            <div id="form-alert" class="form-alert" style="display: none;"></div>
+
+            <form id="contact-form" novalidate>
+              <div class="form-group">
+                <label for="contact-name" class="form-label" data-i18n="contact.form.name_label">Nama Lengkap *</label>
+                <input type="text" id="contact-name" name="name" class="form-control"
+                  placeholder="Masukkan nama lengkap Anda..." required>
+                <span class="invalid-feedback" id="err-name" data-i18n="contact.form.name_err">Nama lengkap wajib diisi
+                  minimal 3 karakter.</span>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="contact-email" class="form-label" data-i18n="contact.form.email_label">Alamat Email
+                    *</label>
+                  <input type="email" id="contact-email" name="email" class="form-control"
+                    placeholder="contoh@domain.com" required>
+                  <span class="invalid-feedback" id="err-email" data-i18n="contact.form.email_err">Alamat email tidak
+                    valid.</span>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-phone" class="form-label" data-i18n="contact.form.phone_label">Nomor Telepon /
+                    WhatsApp *</label>
+                  <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="081234567890"
+                    required>
+                  <span class="invalid-feedback" id="err-phone" data-i18n="contact.form.phone_err">Nomor telepon wajib
+                    diisi (angka, 9-14 digit).</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-subject" class="form-label" data-i18n="contact.form.subject_label">Kategori
+                  Pertanyaan *</label>
+                <select id="contact-subject" name="subject" class="form-control" required>
+                  <option value="" disabled selected data-i18n="contact.form.subject_placeholder">-- Pilih Kategori
+                    Pertanyaan --</option>
+                  <option value="pmb" data-i18n="contact.form.subjects.0">Pendaftaran Mahasiswa Baru (PMB)</option>
+                  <option value="akademik" data-i18n="contact.form.subjects.1">Layanan Akademik & Perkuliahan</option>
+                  <option value="kerjasama" data-i18n="contact.form.subjects.2">Kerja Sama & Bisnis</option>
+                  <option value="lainnya" data-i18n="contact.form.subjects.3">Pertanyaan Umum Lainnya</option>
+                </select>
+                <span class="invalid-feedback" id="err-subject" data-i18n="contact.form.subject_err">Silakan pilih salah
+                  satu kategori.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label" data-i18n="contact.form.message_label">Pesan &
+                  Pertanyaan *</label>
+                <textarea id="contact-message" name="message" class="form-control" rows="5"
+                  placeholder="Tuliskan pesan atau pertanyaan detail Anda di sini..." required></textarea>
+                <span class="invalid-feedback" id="err-message" data-i18n="contact.form.message_err">Pesan wajib diisi
+                  minimal 15 karakter.</span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit w-100" id="btn-submit">
+                <span id="btn-text" data-i18n="contact.form.submit_btn">Kirim Pesan Sekarang</span>
+                <span id="btn-spinner" class="spinner" style="display: none;"></span>
+              </button>
+            </form>
+          </div>
+
+          <!-- Google Maps & Access Guide -->
+          <div class="map-wrapper reveal-on-scroll delay-100">
+            <div class="map-card glass-card">
+              <h3 class="map-title" data-i18n="contact.map_title">Lokasi Kampus di Google Maps</h3>
+              <div class="map-iframe-container">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d126920.2409789258!2d106.7891564!3d-6.229728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3e945e34b9d%3A0x5371bf0fdad786a2!2sJakarta%2C%20Indonesia!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid"
+                  width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade" title="Peta Lokasi Kampus UHM"></iframe>
+              </div>
+
+              <div class="access-guide mt-4">
+                <h4 class="access-title" data-i18n="contact.transport_title">Panduan Transportasi Umum:</h4>
+                <ul class="access-list">
+                  <li>
+                    <div class="transport-item">
+                      <span class="transport-icon">🚌</span>
+                      <span data-i18n="contact.transport_bus_val">Turun di Halte Adhyaksa / Panakukang, jalan kaki 100
+                        meter ke gerbang utama UHM.</span>
+                    </div>
+                    <div class="transport-item">
+                      <span class="transport-icon">🚗</span>
+                      <span data-i18n="contact.transport_train_val">Akses mudah dari berbagai titik kota Makassar dengan
+                        transportasi umum maupun kendaraan pribadi.</span>
+                    </div>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page Specific CSS -->
+  <style>
+    /* Info Boxes */
+    .info-box {
+      padding: 32px 24px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 100%;
+    }
+
+    .info-icon {
+      color: var(--primary-blue);
+      background: rgba(26, 86, 219, 0.1);
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 20px;
+    }
+
+    .info-title {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: var(--primary-navy);
+    }
+
+    .info-desc {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .form-card {
+      padding: 40px;
+    }
+
+    .form-title {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    .form-subtitle {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      line-height: 1.6;
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--primary-navy);
+      margin-bottom: 8px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 14px 18px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      transition: var(--transition-fast);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary-blue);
+      box-shadow: 0 0 0 4px rgba(26, 86, 219, 0.15);
+    }
+
+    .form-control.is-invalid {
+      border-color: #dc2626;
+      background-color: #fef2f2;
+    }
+
+    .invalid-feedback {
+      display: none;
+      font-size: 0.82rem;
+      color: #dc2626;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    .form-control.is-invalid+.invalid-feedback {
+      display: block;
+    }
+
+    .btn-submit {
+      padding: 16px;
+      font-size: 1.05rem;
+      margin-top: 10px;
+      position: relative;
+    }
+
+    .spinner {
+      display: inline-block;
+      width: 20px;
+      height: 20px;
+      border: 3px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top-color: #fff;
+      animation: spin 1s ease-in-out infinite;
+      vertical-align: middle;
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    .form-alert {
+      padding: 16px 20px;
+      border-radius: var(--radius-md);
+      margin-bottom: 24px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .form-alert.success {
+      background-color: #dcfce7;
+      border: 1px solid #86efac;
+      color: #166534;
+    }
+
+    .form-alert.error {
+      background-color: #fee2e2;
+      border: 1px solid #fca5a5;
+      color: #991b1b;
+    }
+
+    /* Map Card */
+    .map-card {
+      padding: 30px;
+    }
+
+    .map-title {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+    }
+
+    .map-iframe-container {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .access-guide {
+      background: var(--bg-subtle);
+      padding: 20px;
+      border-radius: var(--radius-md);
+      border-left: 4px solid var(--accent-gold);
+    }
+
+    .access-title {
+      font-size: 1.05rem;
+      margin-bottom: 12px;
+      color: var(--primary-navy);
+    }
+
+    .access-list li {
+      margin-bottom: 12px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .access-list li:last-child {
+      margin-bottom: 0;
+    }
+
+    .mt-4 {
+      margin-top: 24px;
+    }
+
+    .w-100 {
+      width: 100%;
+    }
+
+    /* Responsive Contact */
+    @media (max-width: 1024px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .form-card {
+        padding: 24px;
+      }
+
+      .form-grid-2 {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+    }
+  </style>
+
+  <!-- Page Specific JavaScript -->
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

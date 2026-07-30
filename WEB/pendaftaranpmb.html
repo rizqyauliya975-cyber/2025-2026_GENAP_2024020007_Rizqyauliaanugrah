@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pendaftaran Mahasiswa Baru (PMB)</title>
+  <meta name="description"
+    content="Formulir pendaftaran online mahasiswa baru Universitas Handayani Makassar (UHM), panduan alur pendaftaran, rincian biaya kuliah, dan beasiswa.">
+
+  <!-- CSS Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+  <!-- Header Placeholder -->
+  <div id="header-placeholder"></div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Page Header -->
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumb">
+          <a href="index.html" data-i18n="nav.home">Beranda</a>
+          <span>/</span>
+          <span data-i18n="nav.admission_btn">Pendaftaran PMB</span>
+        </nav>
+        <h1 class="animate-fade-up" data-i18n="admission.header.title">Pendaftaran Mahasiswa Baru</h1>
+        <p class="animate-fade-up delay-100" data-i18n="admission.header.subtitle">Sistem Penerimaan Mahasiswa Baru
+          Online (PMB) Tahun Akademik 2026/2027. Wujudkan cita-cita masa depan Anda bersama kami.</p>
+      </div>
+    </header>
+
+    <!-- Infographic Steps Section -->
+    <section class="section" style="padding-bottom: 20px;">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title" data-i18n="admission.steps_title">Alur & Tahapan Pendaftaran</h2>
+          <p class="section-subtitle mx-auto">4 langkah mudah untuk menjadi bagian dari keluarga besar Universitas
+            Handayani Makassar (UHM).</p>
+        </div>
+
+        <div class="steps-grid" style="margin-top: 40px;">
+          <!-- Step 1 -->
+          <div class="step-card glass-card reveal-on-scroll">
+            <div class="step-num">01</div>
+            <h3 class="step-title">Isi Formulir Online</h3>
+            <p class="step-desc">Lengkapi biodata pribadi, data sekolah asal, dan pilih program studi impian Anda
+              melalui sistem online di bawah.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card glass-card reveal-on-scroll delay-100">
+            <div class="step-num">02</div>
+            <h3 class="step-title">Unggah Berkas</h3>
+            <p class="step-desc">Unggah pas foto resmi, scan rapor, dan dokumen pendukung lainnya sesuai syarat
+              ketentuan.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card glass-card reveal-on-scroll delay-200">
+            <div class="step-num">03</div>
+            <h3 class="step-title">Seleksi & Verifikasi</h3>
+            <p class="step-desc">Tim admisi akan memverifikasi berkas Anda atau Anda dapat mengikuti tes seleksi
+              akademik berbasis komputer (CBT).</p>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="step-card glass-card reveal-on-scroll delay-300">
+            <div class="step-num">04</div>
+            <h3 class="step-title">Daftar Ulang</h3>
+            <p class="step-desc">Dapatkan surat kelulusan (LoA), lakukan pembayaran biaya registrasi ulang, dan sambut
+              masa orientasi kampus.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirements Section -->
+    <section class="section section-subtle">
+      <div class="container">
+        <div class="grid-2">
+          <!-- Umum -->
+          <div class="req-box glass-card reveal-on-scroll">
+            <h3 class="req-title" data-i18n="admission.req_general">Persyaratan Umum Pendaftaran S1</h3>
+            <ul class="req-list">
+              <li>Lulusan SMA / SMK / MA / Sederajat (Tahun lulus 2024, 2025, atau 2026).</li>
+              <li>Memiliki KTP / Kartu Keluarga / Identitas resmi yang sah.</li>
+              <li>Sehat jasmani dan rohani serta bebas dari penyalahgunaan narkotika.</li>
+              <li>Khusus Fakultas Ilmu Komputer (FIK): Tidak buta warna total maupun parsial.</li>
+            </ul>
+          </div>
+
+          <!-- Khusus -->
+          <div class="req-box glass-card reveal-on-scroll delay-100">
+            <h3 class="req-title" data-i18n="admission.req_docs">Dokumen Berkas yang Harus Disiapkan</h3>
+            <ul class="req-list">
+              <li>Pas foto terbaru warna dengan latar belakang merah / biru (format JPG/PNG, maks. 2MB).</li>
+              <li>Scan Ijazah / Surat Keterangan Lulus (SKL) asli atau dilegalir (format PDF, maks. 5MB).</li>
+              <li>Scan Rapor semester 1 s.d. 5 yang telah dilegalir sekolah (format PDF, maks. 5MB).</li>
+              <li>Sertifikat prestasi akademik atau non-akademik (opsional untuk jalur prestasi).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Multi-Step Registration Form Section -->
+    <section class="section" id="admission-form-section">
+      <div class="container">
+        <div class="wizard-container glass-card reveal-on-scroll">
+
+          <!-- Wizard Header -->
+          <div class="wizard-header text-center">
+            <h2 class="wizard-title" data-i18n="admission.wizard.title">Formulir Pendaftaran Online (PMB)</h2>
+            <p class="wizard-subtitle" data-i18n="admission.wizard.subtitle">Lengkapi setiap tahapan formulir dengan
+              teliti dan benar.</p>
+
+            <!-- Step Indicators -->
+            <div class="wizard-steps">
+              <div class="step-indicator active" data-step="1">
+                <span class="step-circle">1</span>
+                <span class="step-label" data-i18n="admission.wizard.step1_label">Data Pribadi</span>
+              </div>
+              <div class="step-indicator" data-step="2">
+                <span class="step-circle">2</span>
+                <span class="step-label" data-i18n="admission.wizard.step2_label">Prodi & Pendidikan</span>
+              </div>
+              <div class="step-indicator" data-step="3">
+                <span class="step-circle">3</span>
+                <span class="step-label" data-i18n="admission.wizard.step3_label">Unggah Berkas</span>
+              </div>
+              <div class="step-indicator" data-step="4">
+                <span class="step-circle">4</span>
+                <span class="step-label" data-i18n="admission.wizard.step4_label">Konfirmasi</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Alert Feedback -->
+          <div id="wizard-alert" class="form-alert" style="display: none;"></div>
+
+          <!-- Wizard Form -->
+          <form id="pmb-form" novalidate>
+
+            <!-- Step 1: Data Pribadi -->
+            <div class="wizard-panel active" id="panel-1">
+              <h3 class="panel-title">Langkah 1: Data Identitas Pribadi</h3>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label">Nama Lengkap (Sesuai Ijazah) *</label>
+                  <input type="text" id="pmb-name" class="form-control" placeholder="Masukkan nama lengkap..." required>
+                  <span class="invalid-feedback">Nama lengkap wajib diisi (min. 3 karakter).</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Nomor Induk Kependudukan (NIK / KTP) *</label>
+                  <input type="text" id="pmb-nik" class="form-control" placeholder="16 digit NIK..." required
+                    maxlength="16">
+                  <span class="invalid-feedback">NIK wajib diisi tepat 16 digit angka.</span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label">Tempat & Tanggal Lahir *</label>
+                  <div style="display: flex; gap: 10px;">
+                    <input type="text" id="pmb-birthplace" class="form-control" placeholder="Kota Lahir..." required
+                      style="flex: 1;">
+                    <input type="date" id="pmb-birthdate" class="form-control" required style="flex: 1;">
+                  </div>
+                  <span class="invalid-feedback">Tempat dan tanggal lahir wajib diisi.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Jenis Kelamin *</label>
+                  <select id="pmb-gender" class="form-control" required>
+                    <option value="" disabled selected>-- Pilih Jenis Kelamin --</option>
+                    <option value="Laki-laki">Laki-laki</option>
+                    <option value="Perempuan">Perempuan</option>
+                  </select>
+                  <span class="invalid-feedback">Pilih jenis kelamin Anda.</span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Alamat Domisili Lengkap *</label>
+                <textarea id="pmb-address" class="form-control" rows="2"
+                  placeholder="Nama jalan, RT/RW, Kelurahan, Kecamatan, Kota/Kabupaten..." required></textarea>
+                <span class="invalid-feedback">Alamat domisili wajib diisi.</span>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label">Alamat Email Aktif *</label>
+                  <input type="email" id="pmb-email" class="form-control" placeholder="contoh@email.com" required>
+                  <span class="invalid-feedback">Alamat email tidak valid.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Nomor Telepon / WhatsApp *</label>
+                  <input type="tel" id="pmb-phone" class="form-control" placeholder="081234567890" required>
+                  <span class="invalid-feedback">Nomor telepon/WA wajib diisi (9-14 digit angka).</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 2: Pilih Prodi & Pendidikan Asal -->
+            <div class="wizard-panel" id="panel-2">
+              <h3 class="panel-title">Langkah 2: Pilihan Program Studi & Asal Sekolah</h3>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label">Pilihan Program Studi 1 (Utama) *</label>
+                  <select id="pmb-prodi1" class="form-control" required>
+                    <option value="" disabled selected>-- Pilih Program Studi 1 --</option>
+                    <option value="Sistem Komputer (S2)">Sistem Komputer (S2 - FIK)</option>
+                    <option value="Komputerisasi Akuntansi (D3)">Komputerisasi Akuntansi (D3 - FIK)</option>
+                    <option value="Teknik Informatika">Teknik Informatika (S1 - FIK)</option>
+                    <option value="Sistem Informasi">Sistem Informasi (S1 - FIK)</option>
+                    <option value="Sistem Komputer (S1)">Sistem Komputer (S1 - FIK)</option>
+                    <option value="Manajemen Informatika">Manajemen Informatika (D3 - FIK)</option>
+                    <option value="Pendidikan Teknologi Informasi">Pendidikan Teknologi Informasi (S1 - FIK)</option>
+                    <option value="Ilmu Hukum">Ilmu Hukum (S1 - FHSS)</option>
+                    <option value="Bisnis Digital & Kewirausahaan">Bisnis Digital & Kewirausahaan (S1 - FHSS)</option>
+                    <option value="Administrasi Publik">Administrasi Publik (S1 - FHSS)</option>
+                  </select>
+                  <span class="invalid-feedback">Silakan pilih program studi utama Anda.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Pilihan Program Studi 2 (Cadangan) *</label>
+                  <select id="pmb-prodi2" class="form-control" required>
+                    <option value="" disabled selected>-- Pilih Program Studi 2 --</option>
+                    <option value="Sistem Komputer (S2)">Sistem Komputer (S2 - FIK)</option>
+                    <option value="Komputerisasi Akuntansi (D3)">Komputerisasi Akuntansi (D3 - FIK)</option>
+                    <option value="Teknik Informatika">Teknik Informatika (S1 - FIK)</option>
+                    <option value="Sistem Informasi">Sistem Informasi (S1 - FIK)</option>
+                    <option value="Sistem Komputer (S1)">Sistem Komputer (S1 - FIK)</option>
+                    <option value="Manajemen Informatika">Manajemen Informatika (D3 - FIK)</option>
+                    <option value="Pendidikan Teknologi Informasi">Pendidikan Teknologi Informasi (S1 - FIK)</option>
+                    <option value="Ilmu Hukum">Ilmu Hukum (S1 - FHSS)</option>
+                    <option value="Bisnis Digital & Kewirausahaan">Bisnis Digital & Kewirausahaan (S1 - FHSS)</option>
+                    <option value="Administrasi Publik">Administrasi Publik (S1 - FHSS)</option>
+                  </select>
+                  <span class="invalid-feedback">Silakan pilih program studi cadangan.</span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label">Nama Sekolah Asal (SMA/SMK/MA) *</label>
+                  <input type="text" id="pmb-school" class="form-control" placeholder="SMA Negeri 1 Jakarta..."
+                    required>
+                  <span class="invalid-feedback">Nama sekolah asal wajib diisi.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Jurusan Sekolah *</label>
+                  <select id="pmb-major" class="form-control" required>
+                    <option value="" disabled selected>-- Pilih Jurusan --</option>
+                    <option value="IPA / MIPA">IPA / MIPA / Eksakta</option>
+                    <option value="IPS / IIS">IPS / IIS / Sosial</option>
+                    <option value="Bahasa">Bahasa / Sastra</option>
+                    <option value="SMK Teknik / TKJ / RPL">SMK Teknik / TKJ / RPL</option>
+                    <option value="SMK Bisnis / Akuntansi">SMK Bisnis / Akuntansi / Perkantoran</option>
+                    <option value="Lainnya">Lainnya / Sederajat</option>
+                  </select>
+                  <span class="invalid-feedback">Pilih jurusan sekolah asal Anda.</span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label class="form-label">Tahun Lulus *</label>
+                  <select id="pmb-year" class="form-control" required>
+                    <option value="" disabled selected>-- Pilih Tahun --</option>
+                    <option value="2026">2026</option>
+                    <option value="2025">2025</option>
+                    <option value="2024">2024</option>
+                  </select>
+                  <span class="invalid-feedback">Pilih tahun kelulusan Anda.</span>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label">Nilai Rata-rata Rapor (Sem 1-5) *</label>
+                  <input type="number" step="0.01" min="0" max="100" id="pmb-grade" class="form-control"
+                    placeholder="Contoh: 88.50" required>
+                  <span class="invalid-feedback">Masukkan nilai rata-rata rapor (0 - 100).</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 3: Unggah Berkas & Dokumen -->
+            <div class="wizard-panel" id="panel-3">
+              <h3 class="panel-title">Langkah 3: Unggah Berkas Persyaratan</h3>
+              <p class="form-subtitle">Pastikan berkas dapat terbaca dengan jelas. Batas ukuran file tercantum di setiap
+                kolom.</p>
+
+              <div class="form-group">
+                <label class="form-label">Pas Foto Resmi Terbaru (JPG / PNG, maks. 2MB) *</label>
+                <div class="file-upload-box" id="drop-photo">
+                  <input type="file" id="pmb-photo" class="file-input" accept="image/jpeg,image/png" required>
+                  <div class="file-label">
+                    <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none">
+                      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                      <polyline points="17 8 12 3 7 8"></polyline>
+                      <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <span class="file-text" id="text-photo">Klik atau tarik file foto ke sini untuk mengunggah</span>
+                    <span class="file-size" id="size-photo">Format: JPG/PNG (Maks. 2MB)</span>
+                  </div>
+                </div>
+                <span class="invalid-feedback" id="err-photo">Pas foto resmi wajib diunggah.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Scan Ijazah / SKL (PDF, maks. 5MB) *</label>
+                <div class="file-upload-box" id="drop-ijazah">
+                  <input type="file" id="pmb-ijazah" class="file-input" accept=".pdf" required>
+                  <div class="file-label">
+                    <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                      <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <span class="file-text" id="text-ijazah">Klik atau tarik file PDF Ijazah/SKL ke sini</span>
+                    <span class="file-size" id="size-ijazah">Format: PDF (Maks. 5MB)</span>
+                  </div>
+                </div>
+                <span class="invalid-feedback" id="err-ijazah">Scan Ijazah/SKL wajib diunggah.</span>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label">Scan Rapor Semester 1 s.d. 5 (PDF, maks. 5MB) *</label>
+                <div class="file-upload-box" id="drop-rapor">
+                  <input type="file" id="pmb-rapor" class="file-input" accept=".pdf" required>
+                  <div class="file-label">
+                    <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2" fill="none">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                      <line x1="16" y1="13" x2="8" y2="13"></line>
+                      <line x1="16" y1="17" x2="8" y2="17"></line>
+                      <polyline points="10 9 9 9 8 9"></polyline>
+                    </svg>
+                    <span class="file-text" id="text-rapor">Klik atau tarik file PDF Rapor ke sini</span>
+                    <span class="file-size" id="size-rapor">Format: PDF (Maks. 5MB)</span>
+                  </div>
+                </div>
+                <span class="invalid-feedback" id="err-rapor">Scan Rapor wajib diunggah.</span>
+              </div>
+            </div>
+
+            <!-- Step 4: Konfirmasi & Review Data -->
+            <div class="wizard-panel" id="panel-4">
+              <h3 class="panel-title">Langkah 4: Konfirmasi & Kirim Pendaftaran</h3>
+              <p class="form-subtitle">Harap periksa kembali seluruh data yang telah Anda isi. Data yang sudah dikirim
+                tidak dapat diubah kembali.</p>
+
+              <div class="review-box">
+                <h4 class="review-title">Ringkasan Data Pendaftaran Anda:</h4>
+
+                <div class="review-grid">
+                  <div class="review-item">
+                    <span class="review-label">Nama Lengkap:</span>
+                    <strong class="review-val" id="rev-name">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">NIK / KTP:</span>
+                    <strong class="review-val" id="rev-nik">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">TTL & Gender:</span>
+                    <strong class="review-val" id="rev-birth">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">Email & Telepon:</span>
+                    <strong class="review-val" id="rev-contact">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">Alamat Domisili:</span>
+                    <strong class="review-val" id="rev-address">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">Pilihan Prodi 1 & 2:</span>
+                    <strong class="review-val text-blue" id="rev-prodis">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">Asal Sekolah & Jurusan:</span>
+                    <strong class="review-val" id="rev-school">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">Tahun & Nilai Rapor:</span>
+                    <strong class="review-val" id="rev-grade">-</strong>
+                  </div>
+                  <div class="review-item">
+                    <span class="review-label">Status Berkas Unggahan:</span>
+                    <strong class="review-val text-gold" id="rev-files">3 Berkas Siap Diunggah &check;</strong>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-group" style="margin-top: 24px;">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="pmb-agree" required>
+                  <span>Saya menyatakan bahwa seluruh data dan dokumen yang saya unggah adalah <strong>benar, sah, dan
+                      dapat dipertanggungjawabkan</strong>. Jika di kemudian hari ditemukan pemalsuan data, saya
+                    bersedia menerima sanksi pembatalan kelulusan.</span>
+                </label>
+                <span class="invalid-feedback" id="err-agree">Anda wajib menyetujui pernyataan validitas data sebelum
+                  mengirim.</span>
+              </div>
+            </div>
+
+            <!-- Wizard Navigation Buttons -->
+            <div class="wizard-footer">
+              <button type="button" class="btn btn-outline" id="btn-prev" style="display: none;">&larr;
+                Sebelumnya</button>
+              <div style="flex: 1;"></div>
+              <button type="button" class="btn btn-primary" id="btn-next">Selanjutnya &rarr;</button>
+              <button type="submit" class="btn btn-gold" id="btn-submit-pmb" style="display: none;">
+                <span id="pmb-btn-text">Kirim Pendaftaran Sekarang</span>
+                <span id="pmb-btn-spinner" class="spinner" style="display: none;"></span>
+              </button>
+            </div>
+
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tuition Fees & Scholarship Section -->
+    <section class="section section-subtle" id="tuition-section">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title" data-i18n="admission.tuition.title">Rincian Biaya Kuliah & UKT</h2>
+          <p class="section-subtitle mx-auto">Universitas Handayani Makassar menerapkan sistem Uang Kuliah Tunggal (UKT)
+            berkeadilan serta berbagai program beasiswa.</p>
+        </div>
+
+        <!-- Tuition Table -->
+        <div class="table-responsive glass-card reveal-on-scroll"
+          style="margin-top: 40px; padding: 0; overflow-x: auto;">
+          <table class="tuition-table">
+            <thead>
+              <tr>
+                <th>Fakultas / Program Studi</th>
+                <th>UKT Per Semester</th>
+                <th>Biaya Pendaftaran Awal</th>
+                <th>Status Akreditasi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                 <td><strong>Fakultas Ilmu Komputer (FIK)</strong><br><span class="text-light"
+                    style="font-size: 0.85rem;">Sistem Komputer (S2 & S1), Komputerisasi Akuntansi (D3), Teknik Informatika, Sistem Informasi, Manajemen Informatika, Pendidikan Teknologi Informasi</span></td>
+                <td>Rp 4.500.000 - Rp 7.500.000</td>
+                <td>Rp 350.000</td>
+                <td><span class="badge badge-blue">Baik Sekali / Unggul</span></td>
+              </tr>
+              <tr>
+                <td><strong>Fakultas Hukum & Ilmu Sosial (FHSS)</strong><br><span class="text-light"
+                    style="font-size: 0.85rem;">Ilmu Hukum, Bisnis Digital & Kewirausahaan, Administrasi
+                    Publik</span></td>
+                <td>Rp 4.000.000 - Rp 6.500.000</td>
+                <td>Rp 300.000</td>
+                <td><span class="badge badge-blue">Baik Sekali</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Scholarships -->
+        <div class="section-header text-center reveal-on-scroll" style="margin-top: 70px;">
+          <h3 class="section-title" style="font-size: 1.8rem;" data-i18n="admission.scholarship.title">Program Beasiswa
+            Unggulan</h3>
+        </div>
+
+        <div class="grid-3" style="margin-top: 30px;">
+          <div class="scholarship-card glass-card reveal-on-scroll">
+            <span class="badge badge-gold">Beasiswa 100%</span>
+            <h4 class="sch-title">Beasiswa Prestasi Akademik</h4>
+            <p class="sch-desc">Pembebasan biaya UKT hingga 8 semester bagi calon mahasiswa dengan nilai rata-rata rapor
+              &ge; 90 atau juara olimpiade nasional.</p>
+          </div>
+          <div class="scholarship-card glass-card reveal-on-scroll delay-100">
+            <span class="badge badge-blue">Beasiswa 100%</span>
+            <h4 class="sch-title">Beasiswa Tahfidz Al-Qur'an</h4>
+            <p class="sch-desc">Dedyerikan khusus bagi hafidz/hafidzah minimal 15 juz dengan sanad yang jelas serta
+              lulus tes verifikasi internal.</p>
+          </div>
+          <div class="scholarship-card glass-card reveal-on-scroll delay-200">
+            <span class="badge badge-gold">Potongan 50%</span>
+            <h4 class="sch-title">Beasiswa Atlet & Seni Nasional</h4>
+            <p class="sch-desc">Potongan UKT sebesar 50% selama masa studi bagi peraih medali emas/perak pada kejuaraan
+              olahraga atau seni tingkat nasional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq-section">
+      <div class="container">
+        <div class="section-header text-center reveal-on-scroll">
+          <h2 class="section-title" data-i18n="admission.faq.title">Pertanyaan Sering Diajukan (FAQ)</h2>
+          <p class="section-subtitle mx-auto">Temukan jawaban atas pertanyaan yang paling sering ditanyakan oleh calon
+            mahasiswa baru.</p>
+        </div>
+
+        <div class="faq-accordion reveal-on-scroll" style="max-width: 800px; margin: 40px auto 0;">
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>1. Kapan batas akhir pendaftaran PMB Gelombang 3?</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+                class="faq-icon">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Pendaftaran Gelombang 3 ditutup pada tanggal 31 Agustus 2026 pukul 23:59 WIB. Pengumuman hasil seleksi
+                akan disiarkan secara online 5 hari kerja setelah penutupan gelombang.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>2. Apakah bisa mendaftar jika Surat Keterangan Lulus (SKL) belum keluar?</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+                class="faq-icon">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Bisa. Anda dapat mengunggah rapor semester 1 s.d. 5 terlebih dahulu. SKL atau Ijazah resmi dapat
+                disusulkan pada saat proses pendaftaran ulang setelah dinyatakan lulus.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>3. Apakah tersedia fasilitas akomodasi untuk mahasiswa baru dari luar daerah?</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+                class="faq-icon">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Ya, Universitas Handayani Makassar menyediakan informasi dan rekomendasi akomodasi serta rumah kos di
+                sekitar area kampus Jl. Adhyaksa Baru, lengkap dengan akses transportasi yang mudah dan lingkungan yang
+                aman.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span>4. Bagaimana cara pembayaran biaya pendaftaran awal?</span>
+              <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none"
+                class="faq-icon">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div class="faq-answer">
+              <p>Pembayaran dapat dilakukan melalui Virtual Account (VA) Bank Mandiri, BNI, BRI, BCA, maupun melalui
+                dompet digital (OVO, GoPay, DANA) yang akan dihasilkan otomatis setelah Anda mengirimkan formulir ini.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Success Modal on Submit -->
+  <div class="modal-backdrop" id="pmb-success-modal" aria-hidden="true" role="dialog">
+    <div class="modal-content glass-card text-center" style="max-width: 500px; padding: 40px 30px;">
+      <div style="color: #16a34a; margin-bottom: 20px;">
+        <svg viewBox="0 0 24 24" width="64" height="64" stroke="currentColor" stroke-width="2" fill="none">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </div>
+      <span class="badge badge-gold mb-2">Pendaftaran Berhasil</span>
+      <h2 style="font-size: 1.8rem; margin: 10px 0;">Selamat, Pendaftaran Anda Telah Diterima!</h2>
+      <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 24px;">Bukti registrasi online telah
+        dikirimkan ke email Anda. Gunakan nomor registrasi di bawah untuk mengecek status seleksi Anda.</p>
+
+      <div
+        style="background: var(--bg-subtle); padding: 16px; border-radius: var(--radius-md); border: 1px dashed var(--accent-gold); margin-bottom: 24px;">
+        <span style="font-size: 0.85rem; color: var(--text-light); display: block;">NOMOR REGISTRASI PMB:</span>
+        <strong style="font-size: 1.5rem; color: var(--primary-navy); letter-spacing: 2px;"
+          id="pmb-reg-number">REG-2026-XXXX</strong>
+      </div>
+
+      <div style="display: flex; gap: 12px;">
+        <button type="button" class="btn btn-primary w-100" id="btn-print-proof">Cetak Bukti Registrasi</button>
+        <a href="index.html" class="btn btn-outline w-100">Kembali ke Beranda</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer Placeholder -->
+  <div id="footer-placeholder"></div>
+
+  <!-- Page Specific CSS -->
+  <style>
+    /* Steps Grid */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .step-card {
+      padding: 30px 24px;
+      position: relative;
+    }
+
+    .step-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      opacity: 0.4;
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+
+    .step-title {
+      font-size: 1.25rem;
+      margin-bottom: 10px;
+      color: var(--primary-navy);
+    }
+
+    .step-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Requirements */
+    .req-box {
+      padding: 36px 30px;
+      height: 100%;
+    }
+
+    .req-title {
+      font-size: 1.4rem;
+      margin-bottom: 20px;
+      color: var(--primary-navy);
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent-gold);
+    }
+
+    .req-list li {
+      position: relative;
+      padding-left: 28px;
+      margin-bottom: 16px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .req-list li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: #16a34a;
+      font-weight: 700;
+      font-size: 1.1rem;
+    }
+
+    /* Wizard Container */
+    .wizard-container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px;
+    }
+
+    .wizard-title {
+      font-size: 2.2rem;
+      margin-bottom: 8px;
+    }
+
+    .wizard-subtitle {
+      color: var(--text-muted);
+      margin-bottom: 40px;
+    }
+
+    .wizard-steps {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      margin-bottom: 40px;
+      padding: 0 20px;
+    }
+
+    .wizard-steps::before {
+      content: '';
+      position: absolute;
+      top: 20px;
+      left: 40px;
+      right: 40px;
+      height: 2px;
+      background: var(--border-color);
+      z-index: 1;
+    }
+
+    .step-indicator {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      position: relative;
+      z-index: 2;
+      cursor: pointer;
+    }
+
+    .step-circle {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 2px solid var(--border-color);
+      color: var(--text-muted);
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition-fast);
+    }
+
+    .step-indicator.active .step-circle {
+      background: var(--primary-blue);
+      border-color: var(--primary-blue);
+      color: var(--text-white);
+      box-shadow: 0 0 0 6px rgba(26, 86, 219, 0.15);
+    }
+
+    .step-indicator.completed .step-circle {
+      background: var(--accent-gold);
+      border-color: var(--accent-gold);
+      color: var(--primary-navy);
+    }
+
+    .step-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .step-indicator.active .step-label {
+      color: var(--primary-navy);
+      font-weight: 700;
+    }
+
+    /* Wizard Panels */
+    .wizard-panel {
+      display: none;
+      animation: fadeIn 0.4s ease;
+    }
+
+    .wizard-panel.active {
+      display: block;
+    }
+
+    .panel-title {
+      font-size: 1.5rem;
+      margin-bottom: 24px;
+      color: var(--primary-navy);
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .form-grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .form-group {
+      margin-bottom: 20px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      color: var(--primary-navy);
+      margin-bottom: 8px;
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 14px 18px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      color: var(--text-main);
+      transition: var(--transition-fast);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--primary-blue);
+      box-shadow: 0 0 0 4px rgba(26, 86, 219, 0.15);
+    }
+
+    .form-control.is-invalid {
+      border-color: #dc2626;
+      background-color: #fef2f2;
+    }
+
+    .invalid-feedback {
+      display: none;
+      font-size: 0.82rem;
+      color: #dc2626;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+
+    .form-control.is-invalid+.invalid-feedback,
+    .file-upload-box.is-invalid+.invalid-feedback,
+    .checkbox-label input.is-invalid~.invalid-feedback {
+      display: block;
+    }
+
+    /* File Upload Box */
+    .file-upload-box {
+      border: 2px dashed var(--border-color);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      text-align: center;
+      position: relative;
+      background: var(--bg-subtle);
+      transition: var(--transition-fast);
+      cursor: pointer;
+    }
+
+    .file-upload-box:hover {
+      border-color: var(--primary-blue);
+      background: rgba(26, 86, 219, 0.05);
+    }
+
+    .file-upload-box.is-invalid {
+      border-color: #dc2626;
+      background: #fef2f2;
+    }
+
+    .file-input {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      cursor: pointer;
+    }
+
+    .file-label {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--text-muted);
+    }
+
+    .file-text {
+      font-weight: 600;
+      color: var(--primary-navy);
+      font-size: 0.95rem;
+    }
+
+    .file-size {
+      font-size: 0.8rem;
+    }
+
+    /* Review Box */
+    .review-box {
+      background: var(--bg-subtle);
+      padding: 24px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-color);
+    }
+
+    .review-title {
+      font-size: 1.15rem;
+      margin-bottom: 16px;
+      color: var(--primary-navy);
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+
+    .review-item {
+      font-size: 0.92rem;
+    }
+
+    .review-label {
+      color: var(--text-light);
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .review-val {
+      color: var(--text-main);
+      font-size: 0.98rem;
+    }
+
+    .checkbox-label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      cursor: pointer;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      color: var(--text-main);
+    }
+
+    .checkbox-label input {
+      margin-top: 4px;
+      width: 18px;
+      height: 18px;
+      accent-color: var(--primary-blue);
+    }
+
+    /* Wizard Footer */
+    .wizard-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 36px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border-color);
+    }
+
+    /* Tuition Table */
+    .tuition-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    .tuition-table th,
+    .tuition-table td {
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .tuition-table th {
+      background: var(--primary-navy);
+      color: var(--text-white);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .tuition-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .tuition-table tr:hover td {
+      background: var(--bg-subtle);
+    }
+
+    .scholarship-card {
+      padding: 30px;
+      height: 100%;
+    }
+
+    .sch-title {
+      font-size: 1.3rem;
+      margin: 14px 0 10px;
+      color: var(--primary-navy);
+    }
+
+    .sch-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* FAQ Accordion */
+    .faq-item {
+      border: 1px solid var(--border-color);
+      border-radius: var(--radius-md);
+      margin-bottom: 14px;
+      background: var(--bg-surface);
+      overflow: hidden;
+    }
+
+    .faq-question {
+      width: 100%;
+      padding: 20px 24px;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--primary-navy);
+      cursor: pointer;
+      transition: var(--transition-fast);
+    }
+
+    .faq-question:hover {
+      color: var(--primary-blue);
+    }
+
+    .faq-icon {
+      transition: transform 0.3s ease;
+      color: var(--text-muted);
+      flex-shrink: 0;
+    }
+
+    .faq-question[aria-expanded="true"] .faq-icon {
+      transform: rotate(180deg);
+      color: var(--primary-blue);
+    }
+
+    .faq-answer {
+      display: none;
+      padding: 0 24px 20px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+    }
+
+    /* Responsive Admission */
+    @media (max-width: 1024px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .wizard-container {
+        padding: 24px;
+      }
+
+      .form-grid-2,
+      .review-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .wizard-steps {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+
+      .wizard-steps::before {
+        display: none;
+      }
+
+      .step-indicator {
+        width: 45%;
+      }
+    }
+  </style>
+
+  <!-- Page Specific JavaScript -->
+  <script src="js/main.js"></script>
+  <script src="js/admission.js"></script>
+</body>
+
+</html>
